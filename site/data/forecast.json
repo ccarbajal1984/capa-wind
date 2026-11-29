@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-11-29T08:11:13+00:00",
- "fetched_utc": "2026-11-29T08:11:13+00:00",
+ "generated_utc": "2026-11-29T08:47:13+00:00",
+ "fetched_utc": "2026-11-29T08:47:13+00:00",
  "point": {
   "lat": 39.515,
   "lon": 2.565,
@@ -818,5 +818,5 @@
    "url": "https://github.com/ccarbajal1984/capa-wind/blob/main/docs/KNOWLEDGE.md"
   }
  ],
- "arome_sig": "47|1796104800|1796104800|4.2|62"
+ "arome_sig": "47|1796104800|1796104800|3.2|33"
 }
