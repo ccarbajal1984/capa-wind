@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-03T13:01:46+00:00",
- "fetched_utc": "2026-12-03T13:01:46+00:00",
+ "generated_utc": "2026-12-03T13:21:59+00:00",
+ "fetched_utc": "2026-12-03T13:21:59+00:00",
  "point": {
   "lat": 39.515,
   "lon": 2.565,
@@ -21,29 +21,29 @@
     "name": "NE-E (Gregal / Llevant)",
     "clim_key": "NE-E (Gregal/Llevant)",
     "color": "#BA68C8",
-    "why": "11-16 h mean 4.4 kt from 116°; 07-10 h 8.5 kt from 54°",
-    "mean_spd": 4.4,
-    "mean_dir": 116.0,
+    "why": "11-16 h mean 4.7 kt from 119°; 07-10 h 8.5 kt from 54°",
+    "mean_spd": 4.7,
+    "mean_dir": 119.3,
     "morning_dir": 53.7,
     "morning_spd": 8.5
    },
-   "headline": "NE-E (Gregal / Llevant): 4 kt avg from ESE (116°) 11-16 h, TRANSITION day. Favoured: right. Confidence low.",
+   "headline": "NE-E (Gregal / Llevant): 5 kt avg from ESE (119°) 11-16 h, TRANSITION day. Favoured: right. Confidence low.",
    "flags": {
-    "dir_11": 57,
+    "dir_11": 59,
     "dir_16": null,
-    "dir_change_race": 10,
-    "max_hourly_step": 10,
-    "spd_min": 2.2,
-    "spd_max": 8.6,
-    "spd_trend": -6.3,
+    "dir_change_race": 36,
+    "max_hourly_step": 26,
+    "spd_min": 2.3,
+    "spd_max": 8.8,
+    "spd_trend": -6.5,
     "transition": true,
     "pmsl_change_8_18": 0.7,
-    "arome_gust_factor": 1.51,
+    "arome_gust_factor": 1.48,
     "front_risk": false,
-    "land_tmax_12_15": 17.0,
+    "land_tmax_12_15": 17.1,
     "sst": 18.5,
-    "dT_land_sea": -1.5,
-    "offshore_component_09_11_kt": 7.0,
+    "dT_land_sea": -1.4,
+    "offshore_component_09_11_kt": 6.9,
     "sb_index": null,
     "sea_breeze_potential": "none (land not warmer than sea)",
     "air_minus_sea": -3.0,
@@ -51,22 +51,22 @@
     "cloud_mean_race": 100.0
    },
    "evolution": [
-    "11:00 9 kt (g11) ENE 57°",
-    "12:00 6 kt (g11) ENE 67°",
-    "13:00 4 kt (g8) E 96°",
-    "14:00 3 kt (g5) SE 128°",
-    "15:00 2 kt (g5) SSE 165°",
-    "16:00 2 kt (g4) SSW 200°"
+    "11:00 9 kt (g11) ENE 59°",
+    "12:00 7 kt (g11) ENE 69°",
+    "13:00 5 kt (g9) E 95°",
+    "14:00 3 kt (g7) SE 126°",
+    "15:00 2 kt (g5) S 189°",
+    "16:00 2 kt (g5) SSW 204°"
    ],
    "interpretation": [
     "Gregal/Llevant: wind with fetch from the east bay, usually steadier; watch for chop building through the day.",
-    "Land-sea contrast: inland max 17.0 °C vs sea 18.5 °C (ΔT -1.5 °C); morning offshore component 7.0 kt → sea-breeze potential none (land not warmer than sea).",
+    "Land-sea contrast: inland max 17.1 °C vs sea 18.5 °C (ΔT -1.4 °C); morning offshore component 6.9 kt → sea-breeze potential none (land not warmer than sea).",
     "Over the water: air -3.0 °C vs sea → unstable (air colder than sea). Expect puffs and lulls bigger than AROME gusts suggest.",
     "History (NE-E (Gregal / Llevant) (all speeds; fewer than 8 buoy days in the 0-6 kt band), 114 days, Oct-Mar since 2022-11): buoy averaged 12.63 kt (q25-q75 7.22-13.84, n=17) when AROME said 7.7 kt (median of all 114 days). LEPA airport averaged 8.56 kt (n=114). Direction 11→15 h at the buoy: veer 73% / back 18% / steady 9% (n=11)."
    ],
    "strategy": {
     "pattern": "transition",
-    "text": "AROME has the wind changing character during racing (direction change +10° 11→16 h, max hourly step 10°). Treat as a transition day: new wind arrives from one side, expect a postponement or a big one-way shift.",
+    "text": "AROME has the wind changing character during racing (direction change +36° 11→16 h, max hourly step 26°). Treat as a transition day: new wind arrives from one side, expect a postponement or a big one-way shift.",
     "history_bias": "History leans VEER: 73% of analog days veered >5° 11→15 h, 18% backed.",
     "favoured_side": "right",
     "side_text": "Favoured side: RIGHT. NE-E crosses the whole bay from the Arenal side: the east of the bay gets it first, and the wind is more steady at sea. (inference)",
@@ -77,389 +77,7 @@
     "level": "low",
     "score": 1,
     "why": [
-     "AROME HD vs AROME France 11-16 h: mean |Δspeed| 0.2 kt, |Δdir| 2°",
-     "transition in the race window",
-     "AROME HD historical error in this regime at the buoy (Oct-Mar 11-16 h): MAE 2.9 kt, bias -2.1 kt, dir MAE 33.0° (n=66)"
-    ]
-   },
-   "expected_observed": {
-    "lo": 5.8,
-    "mid": 5.9,
-    "hi": 6.8,
-    "ratio": {
-     "n": 17,
-     "median": 1.35,
-     "q25": 1.31,
-     "q75": 1.55
-    },
-    "text": "AROME 11-16 h mean 4.4 kt × historical ratio of buoy-observed to AROME-Portals (q25 1.31, median 1.35, q75 1.55, n=17 days). Hourly AROME range 2.2-8.6 kt. This is open-bay (SOCIB buoy) wind; inshore Portals usually reads lighter."
-   },
-   "analogs": {
-    "label": "NE-E (Gregal / Llevant) (all speeds; fewer than 8 buoy days in the 0-6 kt band)",
-    "stats": {
-     "days": 114,
-     "arome_spd": {
-      "n": 114,
-      "median": 7.7,
-      "q25": 6.16,
-      "q75": 10.05
-     },
-     "buoy_spd": {
-      "n": 17,
-      "median": 12.63,
-      "q25": 7.22,
-      "q75": 13.84
-     },
-     "buoy_max_hourly": {
-      "n": 17,
-      "median": 14.64,
-      "q25": 10.17,
-      "q75": 16.1
-     },
-     "buoy_gust_factor": {
-      "n": 17,
-      "median": 1.05,
-      "q25": 1.04,
-      "q75": 1.08
-     },
-     "buoy_over_arome_ratio": {
-      "n": 17,
-      "median": 1.23,
-      "q25": 1.09,
-      "q75": 1.34
-     },
-     "buoy_over_arome_portals_ratio": {
-      "n": 17,
-      "median": 1.35,
-      "q25": 1.31,
-      "q75": 1.55
-     },
-     "dir_err_buoy_minus_arome": {
-      "n": 15,
-      "median": -24.4,
-      "q25": -38.4,
-      "q75": -7.95
-     },
-     "lepa_spd": {
-      "n": 114,
-      "median": 8.56,
-      "q25": 6.33,
-      "q75": 11.68
-     },
-     "buoy_trend_15_minus_11": {
-      "n": 11,
-      "median": 16.7,
-      "q25": 5.45,
-      "q75": 100.75
-     },
-     "trend_split_pct": {
-      "veer": 73,
-      "back": 18,
-      "steady": 9
-     }
-    }
-   },
-   "climatology": {
-    "shift": {
-     "std": 8.5,
-     "p2p": 19.2,
-     "period": 48.3,
-     "trend": 5.3
-    },
-    "arome_hd_skill": {
-     "n": 66,
-     "bias_kt": -2.1,
-     "mae_kt": 2.9,
-     "dir_bias": 15.0,
-     "dir_mae": 33.0
-    },
-    "diurnal_buoy": {
-     "8": [
-      10.3,
-      52.0
-     ],
-     "9": [
-      10.7,
-      50.0
-     ],
-     "10": [
-      10.7,
-      54.0
-     ],
-     "11": [
-      11.5,
-      59.0
-     ],
-     "12": [
-      11.5,
-      67.0
-     ],
-     "13": [
-      11.2,
-      71.0
-     ],
-     "14": [
-      11.4,
-      73.0
-     ],
-     "15": [
-      11.4,
-      77.0
-     ],
-     "16": [
-      11.1,
-      76.0
-     ],
-     "17": [
-      10.7,
-      72.0
-     ],
-     "18": [
-      10.1,
-      67.0
-     ]
-    }
-   },
-   "rig": {
-    "settings": [
-     {
-      "band": "0-6",
-      "rake_cm": 123.0,
-      "uppers_V": 14,
-      "lowers_D": "loose",
-      "genoa": "V-6M"
-     }
-    ],
-    "notes": [
-     "Runner (burda): Gold Cup notes say mostly ~45-60 % of the scale; ease in lulls/chop, max in the top of the range.",
-     "Rake used at the Gold Cup: 122.5 (max loose), 122.0, 121.5 (windiest days).",
-     "Gold Cup shroud extremes: max tight 20 V / 12 D, max loose 14-15 V / 7-8 D."
-    ],
-    "source": "PLIS_PLAY_TUNING_TABLE.md; DRAGON_COACH.md Gold Cup notes; North Sails Dragon speed guide"
-   },
-   "hourly": [
-    {
-     "time": "08:00",
-     "spd": 8.7,
-     "gst": 10.9,
-     "dir": 50,
-     "compass": "NE",
-     "temp": 13.9,
-     "cloud": 0,
-     "pmsl": 1031.7,
-     "src": "AROME HD",
-     "fr_dir": 43
-    },
-    {
-     "time": "09:00",
-     "spd": 8.5,
-     "gst": 11.1,
-     "dir": 58,
-     "compass": "ENE",
-     "temp": 13.9,
-     "cloud": 0,
-     "pmsl": 1032.3,
-     "src": "AROME HD",
-     "fr_dir": 60
-    },
-    {
-     "time": "10:00",
-     "spd": 8.6,
-     "gst": 10.9,
-     "dir": 51,
-     "compass": "NE",
-     "temp": 13.9,
-     "cloud": 17,
-     "pmsl": 1032.6,
-     "src": "AROME HD",
-     "fr_dir": 49
-    },
-    {
-     "time": "11:00",
-     "spd": 8.6,
-     "gst": 11.3,
-     "dir": 57,
-     "compass": "ENE",
-     "temp": 14.4,
-     "cloud": 100,
-     "pmsl": 1033.0,
-     "src": "AROME HD",
-     "fr_dir": 56
-    },
-    {
-     "time": "12:00",
-     "spd": 6.4,
-     "gst": 10.9,
-     "dir": 67,
-     "compass": "ENE",
-     "temp": 15.0,
-     "cloud": 100,
-     "pmsl": 1032.8,
-     "src": "AROME HD",
-     "fr_dir": 71
-    },
-    {
-     "time": "13:00",
-     "spd": 3.7,
-     "gst": 8.4,
-     "dir": 96,
-     "compass": "E",
-     "temp": 15.3,
-     "cloud": 100,
-     "pmsl": 1032.5,
-     "src": "AROME HD",
-     "fr_dir": 108
-    },
-    {
-     "time": "14:00",
-     "spd": 3.2,
-     "gst": 5.4,
-     "dir": 128,
-     "compass": "SE",
-     "temp": 15.8,
-     "cloud": 100,
-     "pmsl": 1032.3,
-     "src": "AROME HD",
-     "fr_dir": 137
-    },
-    {
-     "time": "15:00",
-     "spd": 2.2,
-     "gst": 5.2,
-     "dir": 165,
-     "compass": "SSE",
-     "temp": 16.1,
-     "cloud": 100,
-     "pmsl": 1032.1,
-     "src": "AROME HD",
-     "fr_dir": 156
-    },
-    {
-     "time": "16:00",
-     "spd": 2.3,
-     "gst": 4.3,
-     "dir": 200,
-     "compass": "SSW",
-     "temp": 16.2,
-     "cloud": 100,
-     "pmsl": 1032.1,
-     "src": "AROME HD",
-     "fr_dir": 207
-    },
-    {
-     "time": "17:00",
-     "spd": 1.2,
-     "gst": 3.9,
-     "dir": 252,
-     "compass": "WSW",
-     "temp": 16.3,
-     "cloud": 100,
-     "pmsl": 1032.2,
-     "src": "AROME HD",
-     "fr_dir": 252
-    },
-    {
-     "time": "18:00",
-     "spd": 0.8,
-     "gst": 2.7,
-     "dir": 346,
-     "compass": "NNW",
-     "temp": 16.4,
-     "cloud": 100,
-     "pmsl": 1032.4,
-     "src": "AROME HD",
-     "fr_dir": 7
-    },
-    {
-     "time": "19:00",
-     "spd": 9.8,
-     "gst": 13.8,
-     "dir": 51,
-     "compass": "NE",
-     "temp": 16.0,
-     "cloud": 100,
-     "pmsl": 1032.7,
-     "src": "AROME HD",
-     "fr_dir": 41
-    },
-    {
-     "time": "20:00",
-     "spd": 8.2,
-     "gst": 12.6,
-     "dir": 54,
-     "compass": "NE",
-     "temp": 15.4,
-     "cloud": 100,
-     "pmsl": 1033.1,
-     "src": "AROME HD",
-     "fr_dir": 44
-    }
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "regime": {
-    "code": "NE_E",
-    "name": "NE-E (Gregal / Llevant)",
-    "clim_key": "NE-E (Gregal/Llevant)",
-    "color": "#BA68C8",
-    "why": "11-16 h mean 4.7 kt from 79°; 07-10 h 8.9 kt from 40°",
-    "mean_spd": 4.7,
-    "mean_dir": 79.0,
-    "morning_dir": 40.0,
-    "morning_spd": 8.9
-   },
-   "headline": "NE-E (Gregal / Llevant): 5 kt avg from E (79°) 11-16 h, TRANSITION day. Favoured: right. Confidence low.",
-   "flags": {
-    "dir_11": 52,
-    "dir_16": null,
-    "dir_change_race": 20,
-    "max_hourly_step": 12,
-    "spd_min": 0.3,
-    "spd_max": 8.9,
-    "spd_trend": -8.6,
-    "transition": true,
-    "pmsl_change_8_18": -0.9,
-    "arome_gust_factor": 1.4,
-    "front_risk": false,
-    "land_tmax_12_15": 17.2,
-    "sst": 18.5,
-    "dT_land_sea": -1.3,
-    "offshore_component_09_11_kt": 8.0,
-    "sb_index": null,
-    "sea_breeze_potential": "none (land not warmer than sea)",
-    "air_minus_sea": -2.4,
-    "stability": "unstable (air colder than sea)",
-    "cloud_mean_race": 90.0
-   },
-   "evolution": [
-    "11:00 9 kt (g12) NE 52°",
-    "12:00 8 kt (g11) ENE 60°",
-    "13:00 6 kt (g10) ENE 72°",
-    "14:00 4 kt (g8) ENE 77°",
-    "15:00 2 kt (g5) E 85°",
-    "16:00 0 kt (g4) SE 135°"
-   ],
-   "interpretation": [
-    "Gregal/Llevant: wind with fetch from the east bay, usually steadier; watch for chop building through the day.",
-    "Land-sea contrast: inland max 17.2 °C vs sea 18.5 °C (ΔT -1.3 °C); morning offshore component 8.0 kt → sea-breeze potential none (land not warmer than sea).",
-    "Over the water: air -2.4 °C vs sea → unstable (air colder than sea). Expect puffs and lulls bigger than AROME gusts suggest.",
-    "History (NE-E (Gregal / Llevant) (all speeds; fewer than 8 buoy days in the 0-6 kt band), 114 days, Oct-Mar since 2022-11): buoy averaged 12.63 kt (q25-q75 7.22-13.84, n=17) when AROME said 7.7 kt (median of all 114 days). LEPA airport averaged 8.56 kt (n=114). Direction 11→15 h at the buoy: veer 73% / back 18% / steady 9% (n=11)."
-   ],
-   "strategy": {
-    "pattern": "transition",
-    "text": "AROME has the wind changing character during racing (direction change +20° 11→16 h, max hourly step 12°). Treat as a transition day: new wind arrives from one side, expect a postponement or a big one-way shift.",
-    "history_bias": "History leans VEER: 73% of analog days veered >5° 11→15 h, 18% backed.",
-    "favoured_side": "right",
-    "side_text": "Favoured side: RIGHT. NE-E crosses the whole bay from the Arenal side: the east of the bay gets it first, and the wind is more steady at sea. (inference)",
-    "start": "Transition: delay committing. In the sequence watch the new wind's side (webcams/stations upwind); start at the end nearer it and keep clear air to tack.",
-    "windward_mark": "Don't take a layline early; the mark can swing a long way. Stay between the fleet and the new wind."
-   },
-   "confidence": {
-    "level": "low",
-    "score": 1,
-    "why": [
-     "AROME HD vs AROME France 11-16 h: mean |Δspeed| 0.8 kt, |Δdir| 3°",
+     "AROME HD vs AROME France 11-16 h: mean |Δspeed| 0.5 kt, |Δdir| 4°",
      "transition in the race window",
      "AROME HD historical error in this regime at the buoy (Oct-Mar 11-16 h): MAE 2.9 kt, bias -2.1 kt, dir MAE 33.0° (n=66)"
     ]
@@ -474,7 +92,7 @@
      "q25": 1.31,
      "q75": 1.55
     },
-    "text": "AROME 11-16 h mean 4.7 kt × historical ratio of buoy-observed to AROME-Portals (q25 1.31, median 1.35, q75 1.55, n=17 days). Hourly AROME range 0.3-8.9 kt. This is open-bay (SOCIB buoy) wind; inshore Portals usually reads lighter."
+    "text": "AROME 11-16 h mean 4.7 kt × historical ratio of buoy-observed to AROME-Portals (q25 1.31, median 1.35, q75 1.55, n=17 days). Hourly AROME range 2.3-8.8 kt. This is open-bay (SOCIB buoy) wind; inshore Portals usually reads lighter."
    },
    "analogs": {
     "label": "NE-E (Gregal / Llevant) (all speeds; fewer than 8 buoy days in the 0-6 kt band)",
@@ -630,158 +248,540 @@
     {
      "time": "08:00",
      "spd": 8.7,
-     "gst": 11.9,
-     "dir": 37,
+     "gst": 10.9,
+     "dir": 50,
      "compass": "NE",
-     "temp": 14.9,
-     "cloud": 100,
-     "pmsl": 1033.9,
+     "temp": 13.9,
+     "cloud": 0,
+     "pmsl": 1031.7,
      "src": "AROME HD",
-     "fr_dir": 26
+     "fr_dir": 43
     },
     {
      "time": "09:00",
-     "spd": 8.8,
-     "gst": 11.3,
-     "dir": 43,
-     "compass": "NE",
-     "temp": 14.9,
-     "cloud": 95,
-     "pmsl": 1034.3,
+     "spd": 8.5,
+     "gst": 11.1,
+     "dir": 58,
+     "compass": "ENE",
+     "temp": 13.9,
+     "cloud": 0,
+     "pmsl": 1032.3,
      "src": "AROME HD",
-     "fr_dir": 36
+     "fr_dir": 60
     },
     {
      "time": "10:00",
-     "spd": 9.1,
-     "gst": 11.7,
-     "dir": 45,
+     "spd": 8.0,
+     "gst": 10.9,
+     "dir": 47,
      "compass": "NE",
-     "temp": 15.1,
-     "cloud": 99,
-     "pmsl": 1034.4,
+     "temp": 14.1,
+     "cloud": 17,
+     "pmsl": 1032.6,
      "src": "AROME HD",
-     "fr_dir": 39
+     "fr_dir": 46
     },
     {
      "time": "11:00",
-     "spd": 8.9,
-     "gst": 11.9,
-     "dir": 52,
-     "compass": "NE",
-     "temp": 15.5,
-     "cloud": 64,
-     "pmsl": 1034.5,
+     "spd": 8.8,
+     "gst": 11.3,
+     "dir": 59,
+     "compass": "ENE",
+     "temp": 14.6,
+     "cloud": 100,
+     "pmsl": 1032.9,
      "src": "AROME HD",
-     "fr_dir": 51
+     "fr_dir": 61
     },
     {
      "time": "12:00",
-     "spd": 7.7,
+     "spd": 6.6,
+     "gst": 11.1,
+     "dir": 69,
+     "compass": "ENE",
+     "temp": 15.0,
+     "cloud": 100,
+     "pmsl": 1032.7,
+     "src": "AROME HD",
+     "fr_dir": 73
+    },
+    {
+     "time": "13:00",
+     "spd": 4.9,
+     "gst": 8.6,
+     "dir": 95,
+     "compass": "E",
+     "temp": 15.5,
+     "cloud": 100,
+     "pmsl": 1032.3,
+     "src": "AROME HD",
+     "fr_dir": 102
+    },
+    {
+     "time": "14:00",
+     "spd": 3.3,
+     "gst": 7.0,
+     "dir": 126,
+     "compass": "SE",
+     "temp": 15.8,
+     "cloud": 100,
+     "pmsl": 1032.2,
+     "src": "AROME HD",
+     "fr_dir": 131
+    },
+    {
+     "time": "15:00",
+     "spd": 2.4,
+     "gst": 5.2,
+     "dir": 189,
+     "compass": "S",
+     "temp": 15.9,
+     "cloud": 100,
+     "pmsl": 1032.1,
+     "src": "AROME HD",
+     "fr_dir": 197
+    },
+    {
+     "time": "16:00",
+     "spd": 2.3,
+     "gst": 4.9,
+     "dir": 204,
+     "compass": "SSW",
+     "temp": 16.0,
+     "cloud": 100,
+     "pmsl": 1032.0,
+     "src": "AROME HD",
+     "fr_dir": 216
+    },
+    {
+     "time": "17:00",
+     "spd": 1.8,
+     "gst": 4.1,
+     "dir": 264,
+     "compass": "W",
+     "temp": 16.2,
+     "cloud": 100,
+     "pmsl": 1032.2,
+     "src": "AROME HD",
+     "fr_dir": 281
+    },
+    {
+     "time": "18:00",
+     "spd": 2.0,
+     "gst": 3.7,
+     "dir": 343,
+     "compass": "NNW",
+     "temp": 16.2,
+     "cloud": 100,
+     "pmsl": 1032.4,
+     "src": "AROME HD",
+     "fr_dir": 6
+    },
+    {
+     "time": "19:00",
+     "spd": 8.3,
+     "gst": 10.7,
+     "dir": 63,
+     "compass": "ENE",
+     "temp": 16.3,
+     "cloud": 100,
+     "pmsl": 1032.7,
+     "src": "AROME HD",
+     "fr_dir": 50
+    },
+    {
+     "time": "20:00",
+     "spd": 8.0,
+     "gst": 10.7,
+     "dir": 51,
+     "compass": "NE",
+     "temp": 15.5,
+     "cloud": 100,
+     "pmsl": 1033.1,
+     "src": "AROME HD",
+     "fr_dir": 43
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "regime": {
+    "code": "NE_E",
+    "name": "NE-E (Gregal / Llevant)",
+    "clim_key": "NE-E (Gregal/Llevant)",
+    "color": "#BA68C8",
+    "why": "11-16 h mean 4.3 kt from 102°; 07-10 h 8.7 kt from 38°",
+    "mean_spd": 4.3,
+    "mean_dir": 101.6,
+    "morning_dir": 37.7,
+    "morning_spd": 8.7
+   },
+   "headline": "NE-E (Gregal / Llevant): 4 kt avg from ESE (102°) 11-16 h, TRANSITION day. Favoured: right. Confidence low.",
+   "flags": {
+    "dir_11": 55,
+    "dir_16": null,
+    "dir_change_race": 13,
+    "max_hourly_step": 8,
+    "spd_min": 1.9,
+    "spd_max": 7.8,
+    "spd_trend": -5.9,
+    "transition": true,
+    "pmsl_change_8_18": -0.9,
+    "arome_gust_factor": 1.45,
+    "front_risk": false,
+    "land_tmax_12_15": 17.4,
+    "sst": 18.5,
+    "dT_land_sea": -1.1,
+    "offshore_component_09_11_kt": 7.6,
+    "sb_index": null,
+    "sea_breeze_potential": "none (land not warmer than sea)",
+    "air_minus_sea": -2.3,
+    "stability": "unstable (air colder than sea)",
+    "cloud_mean_race": 61.0
+   },
+   "evolution": [
+    "11:00 8 kt (g11) NE 55°",
+    "12:00 7 kt (g10) ENE 60°",
+    "13:00 5 kt (g9) ENE 68°",
+    "14:00 2 kt (g7) ESE 107°",
+    "15:00 2 kt (g4) SSE 162°",
+    "16:00 2 kt (g4) S 180°"
+   ],
+   "interpretation": [
+    "Gregal/Llevant: wind with fetch from the east bay, usually steadier; watch for chop building through the day.",
+    "Land-sea contrast: inland max 17.4 °C vs sea 18.5 °C (ΔT -1.1 °C); morning offshore component 7.6 kt → sea-breeze potential none (land not warmer than sea).",
+    "Over the water: air -2.3 °C vs sea → unstable (air colder than sea). Expect puffs and lulls bigger than AROME gusts suggest.",
+    "History (NE-E (Gregal / Llevant) (all speeds; fewer than 8 buoy days in the 0-6 kt band), 114 days, Oct-Mar since 2022-11): buoy averaged 12.63 kt (q25-q75 7.22-13.84, n=17) when AROME said 7.7 kt (median of all 114 days). LEPA airport averaged 8.56 kt (n=114). Direction 11→15 h at the buoy: veer 73% / back 18% / steady 9% (n=11)."
+   ],
+   "strategy": {
+    "pattern": "transition",
+    "text": "AROME has the wind changing character during racing (direction change +13° 11→16 h, max hourly step 8°). Treat as a transition day: new wind arrives from one side, expect a postponement or a big one-way shift.",
+    "history_bias": "History leans VEER: 73% of analog days veered >5° 11→15 h, 18% backed.",
+    "favoured_side": "right",
+    "side_text": "Favoured side: RIGHT. NE-E crosses the whole bay from the Arenal side: the east of the bay gets it first, and the wind is more steady at sea. (inference)",
+    "start": "Transition: delay committing. In the sequence watch the new wind's side (webcams/stations upwind); start at the end nearer it and keep clear air to tack.",
+    "windward_mark": "Don't take a layline early; the mark can swing a long way. Stay between the fleet and the new wind."
+   },
+   "confidence": {
+    "level": "low",
+    "score": 1,
+    "why": [
+     "AROME HD vs AROME France 11-16 h: mean |Δspeed| 0.7 kt, |Δdir| 5°",
+     "transition in the race window",
+     "AROME HD historical error in this regime at the buoy (Oct-Mar 11-16 h): MAE 2.9 kt, bias -2.1 kt, dir MAE 33.0° (n=66)"
+    ]
+   },
+   "expected_observed": {
+    "lo": 5.6,
+    "mid": 5.8,
+    "hi": 6.7,
+    "ratio": {
+     "n": 17,
+     "median": 1.35,
+     "q25": 1.31,
+     "q75": 1.55
+    },
+    "text": "AROME 11-16 h mean 4.3 kt × historical ratio of buoy-observed to AROME-Portals (q25 1.31, median 1.35, q75 1.55, n=17 days). Hourly AROME range 1.9-7.8 kt. This is open-bay (SOCIB buoy) wind; inshore Portals usually reads lighter."
+   },
+   "analogs": {
+    "label": "NE-E (Gregal / Llevant) (all speeds; fewer than 8 buoy days in the 0-6 kt band)",
+    "stats": {
+     "days": 114,
+     "arome_spd": {
+      "n": 114,
+      "median": 7.7,
+      "q25": 6.16,
+      "q75": 10.05
+     },
+     "buoy_spd": {
+      "n": 17,
+      "median": 12.63,
+      "q25": 7.22,
+      "q75": 13.84
+     },
+     "buoy_max_hourly": {
+      "n": 17,
+      "median": 14.64,
+      "q25": 10.17,
+      "q75": 16.1
+     },
+     "buoy_gust_factor": {
+      "n": 17,
+      "median": 1.05,
+      "q25": 1.04,
+      "q75": 1.08
+     },
+     "buoy_over_arome_ratio": {
+      "n": 17,
+      "median": 1.23,
+      "q25": 1.09,
+      "q75": 1.34
+     },
+     "buoy_over_arome_portals_ratio": {
+      "n": 17,
+      "median": 1.35,
+      "q25": 1.31,
+      "q75": 1.55
+     },
+     "dir_err_buoy_minus_arome": {
+      "n": 15,
+      "median": -24.4,
+      "q25": -38.4,
+      "q75": -7.95
+     },
+     "lepa_spd": {
+      "n": 114,
+      "median": 8.56,
+      "q25": 6.33,
+      "q75": 11.68
+     },
+     "buoy_trend_15_minus_11": {
+      "n": 11,
+      "median": 16.7,
+      "q25": 5.45,
+      "q75": 100.75
+     },
+     "trend_split_pct": {
+      "veer": 73,
+      "back": 18,
+      "steady": 9
+     }
+    }
+   },
+   "climatology": {
+    "shift": {
+     "std": 8.5,
+     "p2p": 19.2,
+     "period": 48.3,
+     "trend": 5.3
+    },
+    "arome_hd_skill": {
+     "n": 66,
+     "bias_kt": -2.1,
+     "mae_kt": 2.9,
+     "dir_bias": 15.0,
+     "dir_mae": 33.0
+    },
+    "diurnal_buoy": {
+     "8": [
+      10.3,
+      52.0
+     ],
+     "9": [
+      10.7,
+      50.0
+     ],
+     "10": [
+      10.7,
+      54.0
+     ],
+     "11": [
+      11.5,
+      59.0
+     ],
+     "12": [
+      11.5,
+      67.0
+     ],
+     "13": [
+      11.2,
+      71.0
+     ],
+     "14": [
+      11.4,
+      73.0
+     ],
+     "15": [
+      11.4,
+      77.0
+     ],
+     "16": [
+      11.1,
+      76.0
+     ],
+     "17": [
+      10.7,
+      72.0
+     ],
+     "18": [
+      10.1,
+      67.0
+     ]
+    }
+   },
+   "rig": {
+    "settings": [
+     {
+      "band": "0-6",
+      "rake_cm": 123.0,
+      "uppers_V": 14,
+      "lowers_D": "loose",
+      "genoa": "V-6M"
+     }
+    ],
+    "notes": [
+     "Runner (burda): Gold Cup notes say mostly ~45-60 % of the scale; ease in lulls/chop, max in the top of the range.",
+     "Rake used at the Gold Cup: 122.5 (max loose), 122.0, 121.5 (windiest days).",
+     "Gold Cup shroud extremes: max tight 20 V / 12 D, max loose 14-15 V / 7-8 D."
+    ],
+    "source": "PLIS_PLAY_TUNING_TABLE.md; DRAGON_COACH.md Gold Cup notes; North Sails Dragon speed guide"
+   },
+   "hourly": [
+    {
+     "time": "08:00",
+     "spd": 8.5,
+     "gst": 10.9,
+     "dir": 35,
+     "compass": "NE",
+     "temp": 15.0,
+     "cloud": 100,
+     "pmsl": 1033.9,
+     "src": "AROME HD",
+     "fr_dir": 22
+    },
+    {
+     "time": "09:00",
+     "spd": 8.9,
      "gst": 11.3,
+     "dir": 36,
+     "compass": "NE",
+     "temp": 15.2,
+     "cloud": 100,
+     "pmsl": 1034.2,
+     "src": "AROME HD",
+     "fr_dir": 27
+    },
+    {
+     "time": "10:00",
+     "spd": 8.7,
+     "gst": 11.3,
+     "dir": 44,
+     "compass": "NE",
+     "temp": 15.4,
+     "cloud": 99,
+     "pmsl": 1034.5,
+     "src": "AROME HD",
+     "fr_dir": 37
+    },
+    {
+     "time": "11:00",
+     "spd": 7.8,
+     "gst": 11.3,
+     "dir": 55,
+     "compass": "NE",
+     "temp": 15.6,
+     "cloud": 68,
+     "pmsl": 1034.5,
+     "src": "AROME HD",
+     "fr_dir": 52
+    },
+    {
+     "time": "12:00",
+     "spd": 7.0,
+     "gst": 10.1,
      "dir": 60,
      "compass": "ENE",
      "temp": 15.9,
-     "cloud": 90,
+     "cloud": 31,
      "pmsl": 1034.1,
      "src": "AROME HD",
      "fr_dir": 62
     },
     {
      "time": "13:00",
-     "spd": 5.5,
-     "gst": 9.9,
-     "dir": 72,
+     "spd": 4.6,
+     "gst": 9.1,
+     "dir": 68,
      "compass": "ENE",
-     "temp": 16.1,
-     "cloud": 89,
+     "temp": 16.2,
+     "cloud": 27,
      "pmsl": 1033.4,
      "src": "AROME HD",
      "fr_dir": 79
     },
     {
      "time": "14:00",
-     "spd": 3.6,
-     "gst": 7.6,
-     "dir": 77,
-     "compass": "ENE",
-     "temp": 16.3,
-     "cloud": 100,
+     "spd": 2.0,
+     "gst": 6.6,
+     "dir": 107,
+     "compass": "ESE",
+     "temp": 16.4,
+     "cloud": 64,
      "pmsl": 1033.1,
      "src": "AROME HD",
-     "fr_dir": 86
+     "fr_dir": 90
     },
     {
      "time": "15:00",
-     "spd": 2.1,
-     "gst": 5.4,
-     "dir": 85,
-     "compass": "E",
-     "temp": 16.3,
-     "cloud": 99,
+     "spd": 2.5,
+     "gst": 4.3,
+     "dir": 162,
+     "compass": "SSE",
+     "temp": 16.6,
+     "cloud": 76,
      "pmsl": 1032.8,
      "src": "AROME HD",
-     "fr_dir": 107
+     "fr_dir": 174
     },
     {
      "time": "16:00",
-     "spd": 0.3,
-     "gst": 3.7,
-     "dir": 135,
-     "compass": "SE",
-     "temp": 16.4,
+     "spd": 1.9,
+     "gst": 4.5,
+     "dir": 180,
+     "compass": "S",
+     "temp": 16.6,
      "cloud": 100,
      "pmsl": 1032.8,
      "src": "AROME HD",
-     "fr_dir": 188
+     "fr_dir": 191
     },
     {
      "time": "17:00",
-     "spd": 1.2,
-     "gst": 2.7,
-     "dir": 180,
+     "spd": 2.7,
+     "gst": 4.9,
+     "dir": 176,
      "compass": "S",
-     "temp": 16.5,
-     "cloud": 96,
-     "pmsl": 1032.9,
+     "temp": 16.7,
+     "cloud": 93,
+     "pmsl": 1032.8,
      "src": "AROME HD",
-     "fr_dir": 194
+     "fr_dir": 190
     },
     {
      "time": "18:00",
-     "spd": 1.3,
-     "gst": 3.1,
-     "dir": 207,
-     "compass": "SSW",
-     "temp": 16.5,
-     "cloud": 79,
+     "spd": 2.1,
+     "gst": 4.7,
+     "dir": 185,
+     "compass": "S",
+     "temp": 16.7,
+     "cloud": 99,
      "pmsl": 1033.0,
      "src": "AROME HD",
-     "fr_dir": 261
+     "fr_dir": 216
     },
     {
      "time": "19:00",
-     "spd": 3.2,
-     "gst": 4.1,
-     "dir": 317,
+     "spd": 1.0,
+     "gst": 3.9,
+     "dir": 307,
      "compass": "NW",
-     "temp": 15.8,
-     "cloud": 50,
-     "pmsl": 1033.1,
+     "temp": 16.4,
+     "cloud": 79,
+     "pmsl": 1033.0,
      "src": "AROME HD",
-     "fr_dir": 325
+     "fr_dir": 326
     },
     {
      "time": "20:00",
-     "spd": 2.7,
-     "gst": 3.7,
-     "dir": 330,
-     "compass": "NNW",
-     "temp": 15.5,
-     "cloud": 100,
+     "spd": 2.5,
+     "gst": 1.6,
+     "dir": 315,
+     "compass": "NW",
+     "temp": 15.7,
+     "cloud": 78,
      "pmsl": 1033.2,
      "src": "AROME HD",
-     "fr_dir": 344
+     "fr_dir": 339
     }
    ]
   }
@@ -812,5 +812,5 @@
    "url": "https://github.com/ccarbajal1984/capa-wind/blob/main/docs/KNOWLEDGE.md"
   }
  ],
- "arome_sig": "45|1796461200|1796461200|1.6|90"
+ "arome_sig": "48|1796472000|1796472000|4.4|241"
 }
