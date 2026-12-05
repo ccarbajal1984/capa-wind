@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-05T18:56:30+00:00",
- "fetched_utc": "2026-12-05T18:56:30+00:00",
+ "generated_utc": "2026-12-05T19:01:58+00:00",
+ "fetched_utc": "2026-12-05T19:01:58+00:00",
  "point": {
   "lat": 39.515,
   "lon": 2.565,
@@ -343,7 +343,7 @@
      "compass": "W",
      "temp": 16.4,
      "cloud": 100,
-     "pmsl": 1028.7,
+     "pmsl": 1028.5,
      "src": "AROME HD",
      "fr_dir": 269
     },
@@ -355,7 +355,7 @@
      "compass": "WSW",
      "temp": 16.1,
      "cloud": 100,
-     "pmsl": 1028.6,
+     "pmsl": 1028.5,
      "src": "AROME HD",
      "fr_dir": 273
     },
@@ -379,7 +379,7 @@
      "compass": "WNW",
      "temp": 16.2,
      "cloud": 100,
-     "pmsl": 1028.8,
+     "pmsl": 1028.6,
      "src": "AROME HD",
      "fr_dir": 288
     },
@@ -423,9 +423,9 @@
     "pmsl_change_8_18": 0.5,
     "arome_gust_factor": 1.45,
     "front_risk": false,
-    "land_tmax_12_15": 16.8,
+    "land_tmax_12_15": 16.5,
     "sst": 18.4,
-    "dT_land_sea": -1.6,
+    "dT_land_sea": -1.9,
     "offshore_component_09_11_kt": 9.6,
     "sb_index": null,
     "sea_breeze_potential": "none (land not warmer than sea)",
@@ -443,7 +443,7 @@
    ],
    "interpretation": [
     "Gregal/Llevant: wind with fetch from the east bay, usually steadier; watch for chop building through the day.",
-    "Land-sea contrast: inland max 16.8 °C vs sea 18.4 °C (ΔT -1.6 °C); morning offshore component 9.6 kt → sea-breeze potential none (land not warmer than sea).",
+    "Land-sea contrast: inland max 16.5 °C vs sea 18.4 °C (ΔT -1.9 °C); morning offshore component 9.6 kt → sea-breeze potential none (land not warmer than sea).",
     "Over the water: air -2.8 °C vs sea → unstable (air colder than sea). Expect puffs and lulls bigger than AROME gusts suggest.",
     "History (NE-E (Gregal / Llevant) (all speeds; fewer than 8 buoy days in the 10-15 kt band), 114 days, Oct-Mar since 2022-11): buoy averaged 12.63 kt (q25-q75 7.22-13.84, n=17) when AROME said 7.7 kt (median of all 114 days). LEPA airport averaged 8.56 kt (n=114). Direction 11→15 h at the buoy: veer 73% / back 18% / steady 9% (n=11)."
    ],
@@ -640,7 +640,7 @@
      "compass": "NE",
      "temp": 14.6,
      "cloud": 100,
-     "pmsl": 1028.5,
+     "pmsl": 1028.4,
      "src": "AROME HD",
      "fr_dir": 50
     },
@@ -664,7 +664,7 @@
      "compass": "ENE",
      "temp": 14.6,
      "cloud": 100,
-     "pmsl": 1029.3,
+     "pmsl": 1029.4,
      "src": "AROME HD",
      "fr_dir": 55
     },
@@ -724,7 +724,7 @@
      "compass": "ENE",
      "temp": 16.5,
      "cloud": 100,
-     "pmsl": 1028.0,
+     "pmsl": 1028.1,
      "src": "AROME HD",
      "fr_dir": 64
     },
@@ -736,7 +736,7 @@
      "compass": "ENE",
      "temp": 16.2,
      "cloud": 3,
-     "pmsl": 1028.2,
+     "pmsl": 1028.3,
      "src": "AROME HD",
      "fr_dir": 59
     },
@@ -772,7 +772,7 @@
      "compass": "NE",
      "temp": 15.2,
      "cloud": 0,
-     "pmsl": 1029.9,
+     "pmsl": 1029.7,
      "src": "AROME HD",
      "fr_dir": 37
     }
@@ -805,5 +805,5 @@
    "url": "https://github.com/ccarbajal1984/capa-wind/blob/main/docs/KNOWLEDGE.md"
   }
  ],
- "arome_sig": "48|1796662800|1796662800|11.0|48"
+ "arome_sig": "48|1796666400|1796666400|10.4|37"
 }
