@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-07T18:57:15+00:00",
- "fetched_utc": "2026-12-07T18:57:15+00:00",
+ "generated_utc": "2026-12-07T19:01:25+00:00",
+ "fetched_utc": "2026-12-07T19:01:25+00:00",
  "point": {
   "lat": 39.515,
   "lon": 2.565,
@@ -37,7 +37,7 @@
     "spd_max": 14.5,
     "spd_trend": -5.3,
     "transition": false,
-    "pmsl_change_8_18": 1.1,
+    "pmsl_change_8_18": 1.2,
     "arome_gust_factor": 1.4,
     "front_risk": false,
     "land_tmax_12_15": 17.1,
@@ -349,7 +349,7 @@
      "compass": "ENE",
      "temp": 17.3,
      "cloud": 70,
-     "pmsl": 1032.3,
+     "pmsl": 1032.4,
      "src": "AROME HD",
      "fr_dir": 61
     },
@@ -361,7 +361,7 @@
      "compass": "ENE",
      "temp": 16.7,
      "cloud": 7,
-     "pmsl": 1032.4,
+     "pmsl": 1032.5,
      "src": "AROME HD",
      "fr_dir": 57
     },
@@ -373,7 +373,7 @@
      "compass": "NE",
      "temp": 16.2,
      "cloud": 1,
-     "pmsl": 1032.8,
+     "pmsl": 1032.9,
      "src": "AROME HD",
      "fr_dir": 46
     },
@@ -385,7 +385,7 @@
      "compass": "NE",
      "temp": 15.5,
      "cloud": 0,
-     "pmsl": 1033.2,
+     "pmsl": 1033.1,
      "src": "AROME HD",
      "fr_dir": 34
     },
@@ -397,7 +397,7 @@
      "compass": "NE",
      "temp": 15.3,
      "cloud": 0,
-     "pmsl": 1033.6,
+     "pmsl": 1033.4,
      "src": "AROME HD",
      "fr_dir": 34
     }
@@ -659,7 +659,7 @@
      "compass": "E",
      "temp": 14.3,
      "cloud": 0,
-     "pmsl": 1033.6,
+     "pmsl": 1033.5,
      "src": "AROME HD",
      "fr_dir": 108
     },
@@ -671,7 +671,7 @@
      "compass": "ESE",
      "temp": 14.5,
      "cloud": 0,
-     "pmsl": 1033.0,
+     "pmsl": 1032.9,
      "src": "AROME HD",
      "fr_dir": 143
     },
@@ -788,5 +788,5 @@
    "url": "https://github.com/ccarbajal1984/capa-wind/blob/main/docs/KNOWLEDGE.md"
   }
  ],
- "arome_sig": "48|1796835600|1796835600|4.2|347"
+ "arome_sig": "48|1796839200|1796839200|5.8|345"
 }
