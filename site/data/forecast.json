@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-08T13:21:43+00:00",
- "fetched_utc": "2026-12-08T13:21:43+00:00",
+ "generated_utc": "2026-12-08T14:01:22+00:00",
+ "fetched_utc": "2026-12-08T14:01:22+00:00",
  "point": {
   "lat": 39.515,
   "lon": 2.565,
@@ -40,9 +40,9 @@
     "pmsl_change_8_18": -2.3,
     "arome_gust_factor": null,
     "front_risk": false,
-    "land_tmax_12_15": 16.8,
+    "land_tmax_12_15": 16.9,
     "sst": 18.4,
-    "dT_land_sea": -1.6,
+    "dT_land_sea": -1.5,
     "offshore_component_09_11_kt": 1.0,
     "sb_index": null,
     "sea_breeze_potential": "none (land not warmer than sea)",
@@ -60,7 +60,7 @@
    ],
    "interpretation": [
     "Light/variable: expect postponements; any thermal from the S-SW in the afternoon is the likely racing wind.",
-    "Land-sea contrast: inland max 16.8 °C vs sea 18.4 °C (ΔT -1.6 °C); morning offshore component 1.0 kt → sea-breeze potential none (land not warmer than sea).",
+    "Land-sea contrast: inland max 16.9 °C vs sea 18.4 °C (ΔT -1.5 °C); morning offshore component 1.0 kt → sea-breeze potential none (land not warmer than sea).",
     "Over the water: air -4.0 °C vs sea → unstable (air colder than sea). Expect puffs and lulls bigger than AROME gusts suggest.",
     "Cloud 0% during racing.",
     "History (Light / variable (all speeds; fewer than 8 buoy days in the 0-6 kt band), 64 days, Oct-Mar since 2022-11): buoy averaged 4.52 kt (q25-q75 4.3-4.87, n=7) when AROME said 3.48 kt (median of all 64 days). LEPA airport averaged 4.05 kt (n=64)."
@@ -77,7 +77,7 @@
     "level": "low",
     "score": 1,
     "why": [
-     "AROME HD vs AROME France 11-16 h: mean |Δspeed| 1.0 kt, |Δdir| 3°",
+     "AROME HD vs AROME France 11-16 h: mean |Δspeed| 0.7 kt, |Δdir| 2°",
      "light wind: direction is unreliable at <4 kt",
      "AROME HD historical error in this regime at the buoy (Oct-Mar 11-16 h): MAE 1.8 kt, bias +0.8 kt, dir MAE 19.0° (n=24)",
      "few historical buoy analogs (n=7)"
@@ -245,9 +245,9 @@
      "compass": "N",
      "temp": 13.5,
      "cloud": 0,
-     "pmsl": 1034.0,
+     "pmsl": 1034.1,
      "src": "AROME HD",
-     "fr_dir": 240
+     "fr_dir": 124
     },
     {
      "time": "11:00",
@@ -259,7 +259,7 @@
      "cloud": 0,
      "pmsl": 1034.2,
      "src": "AROME HD",
-     "fr_dir": 202
+     "fr_dir": 180
     },
     {
      "time": "12:00",
@@ -271,7 +271,7 @@
      "cloud": 0,
      "pmsl": 1033.7,
      "src": "AROME HD",
-     "fr_dir": 152
+     "fr_dir": 145
     },
     {
      "time": "13:00",
@@ -283,7 +283,7 @@
      "cloud": 0,
      "pmsl": 1033.1,
      "src": "AROME HD",
-     "fr_dir": 145
+     "fr_dir": 146
     },
     {
      "time": "14:00",
@@ -295,7 +295,7 @@
      "cloud": 0,
      "pmsl": 1032.4,
      "src": "AROME HD",
-     "fr_dir": 167
+     "fr_dir": 171
     },
     {
      "time": "15:00",
@@ -307,7 +307,7 @@
      "cloud": 0,
      "pmsl": 1031.9,
      "src": "AROME HD",
-     "fr_dir": 188
+     "fr_dir": 192
     },
     {
      "time": "16:00",
@@ -317,7 +317,7 @@
      "compass": "SSW",
      "temp": 15.1,
      "cloud": 0,
-     "pmsl": 1031.7,
+     "pmsl": 1031.6,
      "src": "AROME HD",
      "fr_dir": 193
     },
@@ -331,7 +331,7 @@
      "cloud": 0,
      "pmsl": 1031.4,
      "src": "AROME HD",
-     "fr_dir": 45
+     "fr_dir": 162
     },
     {
      "time": "18:00",
@@ -343,7 +343,7 @@
      "cloud": 0,
      "pmsl": 1031.3,
      "src": "AROME HD",
-     "fr_dir": 13
+     "fr_dir": 4
     },
     {
      "time": "19:00",
@@ -355,7 +355,7 @@
      "cloud": 0,
      "pmsl": 1031.4,
      "src": "AROME HD",
-     "fr_dir": 44
+     "fr_dir": 46
     },
     {
      "time": "20:00",
@@ -367,7 +367,7 @@
      "cloud": 0,
      "pmsl": 1031.4,
      "src": "AROME HD",
-     "fr_dir": 48
+     "fr_dir": 53
     }
    ]
   },
@@ -397,15 +397,15 @@
     "pmsl_change_8_18": -2.3,
     "arome_gust_factor": 1.46,
     "front_risk": false,
-    "land_tmax_12_15": 17.3,
+    "land_tmax_12_15": 17.2,
     "sst": 18.3,
-    "dT_land_sea": -1.0,
+    "dT_land_sea": -1.1,
     "offshore_component_09_11_kt": 0.0,
     "sb_index": null,
     "sea_breeze_potential": "none (land not warmer than sea)",
     "air_minus_sea": -2.4,
     "stability": "unstable (air colder than sea)",
-    "cloud_mean_race": 1.0
+    "cloud_mean_race": 2.0
    },
    "evolution": [
     "11:00 6 kt (g9) W 266°",
@@ -417,7 +417,7 @@
    ],
    "interpretation": [
     "Ponent over the land: watch the Calvià headland shadows; AROME historically biased +0.9 kt here (HD, buoy point).",
-    "Land-sea contrast: inland max 17.3 °C vs sea 18.3 °C (ΔT -1.0 °C); morning offshore component 0.0 kt → sea-breeze potential none (land not warmer than sea).",
+    "Land-sea contrast: inland max 17.2 °C vs sea 18.3 °C (ΔT -1.1 °C); morning offshore component 0.0 kt → sea-breeze potential none (land not warmer than sea).",
     "Over the water: air -2.4 °C vs sea → unstable (air colder than sea). Expect puffs and lulls bigger than AROME gusts suggest.",
     "History (W-WNW (Ponent), AROME 6-10 kt, 52 days, Oct-Mar since 2022-11): buoy averaged 9.85 kt (q25-q75 8.95-12.42, n=9) when AROME said 7.8 kt (median of all 52 days). LEPA airport averaged 8.79 kt (n=52). Direction 11→15 h at the buoy: veer 40% / back 60% / steady 0% (n=5)."
    ],
@@ -434,7 +434,7 @@
     "level": "high",
     "score": 3,
     "why": [
-     "AROME HD vs AROME France 11-16 h: mean |Δspeed| 0.4 kt, |Δdir| 10°",
+     "AROME HD vs AROME France 11-16 h: mean |Δspeed| 0.8 kt, |Δdir| 6°",
      "AROME HD historical error in this regime at the buoy (Oct-Mar 11-16 h): MAE 2.3 kt, bias +0.9 kt, dir MAE 18.0° (n=113)"
     ]
    },
@@ -623,7 +623,7 @@
      "cloud": 0,
      "pmsl": 1028.9,
      "src": "AROME HD",
-     "fr_dir": 72
+     "fr_dir": 207
     },
     {
      "time": "10:00",
@@ -633,9 +633,9 @@
      "compass": "W",
      "temp": 14.1,
      "cloud": 0,
-     "pmsl": 1029.2,
+     "pmsl": 1029.1,
      "src": "AROME HD",
-     "fr_dir": 217
+     "fr_dir": 270
     },
     {
      "time": "11:00",
@@ -644,10 +644,10 @@
      "dir": 266,
      "compass": "W",
      "temp": 14.8,
-     "cloud": 1,
+     "cloud": 0,
      "pmsl": 1029.1,
      "src": "AROME HD",
-     "fr_dir": 257
+     "fr_dir": 265
     },
     {
      "time": "12:00",
@@ -656,8 +656,8 @@
      "dir": 264,
      "compass": "W",
      "temp": 15.8,
-     "cloud": 2,
-     "pmsl": 1028.4,
+     "cloud": 3,
+     "pmsl": 1028.3,
      "src": "AROME HD",
      "fr_dir": 253
     },
@@ -668,10 +668,10 @@
      "dir": 262,
      "compass": "W",
      "temp": 15.9,
-     "cloud": 0,
+     "cloud": 1,
      "pmsl": 1027.6,
      "src": "AROME HD",
-     "fr_dir": 252
+     "fr_dir": 251
     },
     {
      "time": "14:00",
@@ -681,9 +681,9 @@
      "compass": "W",
      "temp": 16.1,
      "cloud": 1,
-     "pmsl": 1027.1,
+     "pmsl": 1027.0,
      "src": "AROME HD",
-     "fr_dir": 252
+     "fr_dir": 254
     },
     {
      "time": "15:00",
@@ -692,10 +692,10 @@
      "dir": 262,
      "compass": "W",
      "temp": 16.3,
-     "cloud": 1,
+     "cloud": 5,
      "pmsl": 1026.6,
      "src": "AROME HD",
-     "fr_dir": 255
+     "fr_dir": 261
     },
     {
      "time": "16:00",
@@ -704,10 +704,10 @@
      "dir": 268,
      "compass": "W",
      "temp": 16.2,
-     "cloud": 0,
-     "pmsl": 1026.5,
+     "cloud": 4,
+     "pmsl": 1026.4,
      "src": "AROME HD",
-     "fr_dir": 259
+     "fr_dir": 266
     },
     {
      "time": "17:00",
@@ -716,10 +716,10 @@
      "dir": 279,
      "compass": "W",
      "temp": 16.1,
-     "cloud": 3,
+     "cloud": 25,
      "pmsl": 1026.5,
      "src": "AROME HD",
-     "fr_dir": 275
+     "fr_dir": 283
     },
     {
      "time": "18:00",
@@ -731,7 +731,7 @@
      "cloud": 0,
      "pmsl": 1026.6,
      "src": "AROME HD",
-     "fr_dir": 303
+     "fr_dir": 305
     },
     {
      "time": "19:00",
@@ -740,10 +740,10 @@
      "dir": 319,
      "compass": "NW",
      "temp": 15.3,
-     "cloud": 23,
+     "cloud": 93,
      "pmsl": 1026.8,
      "src": "AROME HD",
-     "fr_dir": 326
+     "fr_dir": 317
     },
     {
      "time": "20:00",
@@ -752,10 +752,10 @@
      "dir": 328,
      "compass": "NNW",
      "temp": 14.8,
-     "cloud": 74,
-     "pmsl": 1027.0,
+     "cloud": 33,
+     "pmsl": 1027.1,
      "src": "AROME HD",
-     "fr_dir": 341
+     "fr_dir": 335
     }
    ]
   }
@@ -786,5 +786,5 @@
    "url": "https://github.com/ccarbajal1984/capa-wind/blob/main/docs/KNOWLEDGE.md"
   }
  ],
- "arome_sig": "48|1796904000|1796904000|3.9|177"
+ "arome_sig": "47|1796904000|1796904000|3.9|177"
 }
