@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-10T12:02:43+00:00",
- "fetched_utc": "2026-12-10T12:02:43+00:00",
+ "generated_utc": "2026-12-10T13:01:48+00:00",
+ "fetched_utc": "2026-12-10T13:01:48+00:00",
  "point": {
   "lat": 39.515,
   "lon": 2.565,
@@ -41,13 +41,13 @@
     "arome_gust_factor": 1.53,
     "front_risk": false,
     "land_tmax_12_15": 17.3,
-    "sst": 18.3,
-    "dT_land_sea": -1.0,
+    "sst": 18.1,
+    "dT_land_sea": -0.8,
     "offshore_component_09_11_kt": 2.1,
     "sb_index": null,
     "sea_breeze_potential": "none (land not warmer than sea)",
-    "air_minus_sea": -2.1,
-    "stability": "unstable (air colder than sea)",
+    "air_minus_sea": -1.9,
+    "stability": "near-neutral",
     "cloud_mean_race": 0.0
    },
    "evolution": [
@@ -60,8 +60,8 @@
    ],
    "interpretation": [
     "Ponent over the land: watch the Calvià headland shadows; AROME historically biased +0.9 kt here (HD, buoy point).",
-    "Land-sea contrast: inland max 17.3 °C vs sea 18.3 °C (ΔT -1.0 °C); morning offshore component 2.1 kt → sea-breeze potential none (land not warmer than sea).",
-    "Over the water: air -2.1 °C vs sea → unstable (air colder than sea). Expect puffs and lulls bigger than AROME gusts suggest.",
+    "Land-sea contrast: inland max 17.3 °C vs sea 18.1 °C (ΔT -0.8 °C); morning offshore component 2.1 kt → sea-breeze potential none (land not warmer than sea).",
+    "Over the water: air -1.9 °C vs sea → near-neutral.",
     "History (W-WNW (Ponent), AROME 6-10 kt, 52 days, Oct-Mar since 2022-11): buoy averaged 9.85 kt (q25-q75 8.95-12.42, n=9) when AROME said 7.8 kt (median of all 52 days). LEPA airport averaged 8.79 kt (n=52). Direction 11→15 h at the buoy: veer 40% / back 60% / steady 0% (n=5)."
    ],
    "strategy": {
@@ -429,12 +429,12 @@
     "arome_gust_factor": 1.62,
     "front_risk": true,
     "land_tmax_12_15": 17.6,
-    "sst": 18.2,
-    "dT_land_sea": -0.6,
+    "sst": 17.9,
+    "dT_land_sea": -0.3,
     "offshore_component_09_11_kt": 3.5,
     "sb_index": null,
     "sea_breeze_potential": "none (land not warmer than sea)",
-    "air_minus_sea": -1.8,
+    "air_minus_sea": -1.5,
     "stability": "near-neutral",
     "cloud_mean_race": 59.0
    },
@@ -448,8 +448,8 @@
    ],
    "interpretation": [
     "Offshore northerly: gusty and shifty near shore, flatter water close in; expect the wind to ease or back late if the gradient weakens (watch AROME trend).",
-    "Land-sea contrast: inland max 17.6 °C vs sea 18.2 °C (ΔT -0.6 °C); morning offshore component 3.5 kt → sea-breeze potential none (land not warmer than sea).",
-    "Over the water: air -1.8 °C vs sea → near-neutral.",
+    "Land-sea contrast: inland max 17.6 °C vs sea 17.9 °C (ΔT -0.3 °C); morning offshore component 3.5 kt → sea-breeze potential none (land not warmer than sea).",
+    "Over the water: air -1.5 °C vs sea → near-neutral.",
     "Front/instability warning: MSL pressure change 08→18 h -0.5 hPa, AROME gust factor 1.62.",
     "History (Northerly (Tramuntana / Mestral) (all speeds; fewer than 8 buoy days in the 10-15 kt band), 104 days, Oct-Mar since 2022-11): buoy averaged 11.86 kt (q25-q75 9.58-13.36, n=20) when AROME said 8.05 kt (median of all 104 days). LEPA airport averaged 11.05 kt (n=104). Direction 11→15 h at the buoy: veer 50% / back 33% / steady 17% (n=6)."
    ],
@@ -812,5 +812,5 @@
    "url": "https://github.com/ccarbajal1984/capa-wind/blob/main/docs/KNOWLEDGE.md"
   }
  ],
- "arome_sig": "46|1797066000|1797066000|0.4|297"
+ "arome_sig": "45|1797066000|1797066000|0.4|297"
 }
