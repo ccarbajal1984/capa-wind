@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-12T12:01:24+00:00",
- "fetched_utc": "2026-12-12T12:01:24+00:00",
+ "generated_utc": "2026-12-12T13:02:08+00:00",
+ "fetched_utc": "2026-12-12T13:02:08+00:00",
  "point": {
   "lat": 39.515,
   "lon": 2.565,
@@ -41,12 +41,12 @@
     "arome_gust_factor": null,
     "front_risk": false,
     "land_tmax_12_15": 17.1,
-    "sst": 17.8,
-    "dT_land_sea": -0.7,
+    "sst": 17.9,
+    "dT_land_sea": -0.8,
     "offshore_component_09_11_kt": 1.8,
     "sb_index": null,
     "sea_breeze_potential": "none (land not warmer than sea)",
-    "air_minus_sea": -2.4,
+    "air_minus_sea": -2.5,
     "stability": "unstable (air colder than sea)",
     "cloud_mean_race": 32.0
    },
@@ -60,8 +60,8 @@
    ],
    "interpretation": [
     "Sea-breeze day per AROME: morning NNW land breeze, then S-SW filling. Climatology (buoy, winter): calm patch ~11 h, ~215° from 12 h, peak ~8.5 kt at 14 h.",
-    "Land-sea contrast: inland max 17.1 °C vs sea 17.8 °C (ΔT -0.7 °C); morning offshore component 1.8 kt → sea-breeze potential none (land not warmer than sea).",
-    "Over the water: air -2.4 °C vs sea → unstable (air colder than sea). Expect puffs and lulls bigger than AROME gusts suggest.",
+    "Land-sea contrast: inland max 17.1 °C vs sea 17.9 °C (ΔT -0.8 °C); morning offshore component 1.8 kt → sea-breeze potential none (land not warmer than sea).",
+    "Over the water: air -2.5 °C vs sea → unstable (air colder than sea). Expect puffs and lulls bigger than AROME gusts suggest.",
     "Cloud 32% during racing.",
     "History (Sea breeze (Embat, S-SW), AROME 0-6 kt, 77 days, Oct-Mar since 2022-11): buoy averaged 6.07 kt (q25-q75 5.67-6.95, n=18) when AROME said 5.12 kt (median of all 77 days). LEPA airport averaged 5.5 kt (n=77). Direction 11→15 h at the buoy: veer 100% / back 0% / steady 0% (n=2)."
    ],
@@ -423,12 +423,12 @@
     "arome_gust_factor": null,
     "front_risk": false,
     "land_tmax_12_15": 15.6,
-    "sst": 17.8,
-    "dT_land_sea": -2.2,
+    "sst": 17.9,
+    "dT_land_sea": -2.3,
     "offshore_component_09_11_kt": 2.3,
     "sb_index": null,
     "sea_breeze_potential": "none (land not warmer than sea)",
-    "air_minus_sea": -2.2,
+    "air_minus_sea": -2.3,
     "stability": "unstable (air colder than sea)",
     "cloud_mean_race": 86.0
    },
@@ -442,8 +442,8 @@
    ],
    "interpretation": [
     "Gregal/Llevant: wind with fetch from the east bay, usually steadier; watch for chop building through the day.",
-    "Land-sea contrast: inland max 15.6 °C vs sea 17.8 °C (ΔT -2.2 °C); morning offshore component 2.3 kt → sea-breeze potential none (land not warmer than sea).",
-    "Over the water: air -2.2 °C vs sea → unstable (air colder than sea). Expect puffs and lulls bigger than AROME gusts suggest.",
+    "Land-sea contrast: inland max 15.6 °C vs sea 17.9 °C (ΔT -2.3 °C); morning offshore component 2.3 kt → sea-breeze potential none (land not warmer than sea).",
+    "Over the water: air -2.3 °C vs sea → unstable (air colder than sea). Expect puffs and lulls bigger than AROME gusts suggest.",
     "History (NE-E (Gregal / Llevant) (all speeds; fewer than 8 buoy days in the 0-6 kt band), 114 days, Oct-Mar since 2022-11): buoy averaged 12.63 kt (q25-q75 7.22-13.84, n=17) when AROME said 7.7 kt (median of all 114 days). LEPA airport averaged 8.56 kt (n=114). Direction 11→15 h at the buoy: veer 73% / back 18% / steady 9% (n=11)."
    ],
    "strategy": {
@@ -811,5 +811,5 @@
    "url": "https://github.com/ccarbajal1984/capa-wind/blob/main/docs/KNOWLEDGE.md"
   }
  ],
- "arome_sig": "46|1797238800|1797238800|0.8|45"
+ "arome_sig": "45|1797238800|1797238800|0.8|45"
 }
