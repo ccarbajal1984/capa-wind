@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-14T22:01:47+00:00",
- "fetched_utc": "2026-12-14T22:01:47+00:00",
+ "generated_utc": "2026-12-14T23:07:21+00:00",
+ "fetched_utc": "2026-12-14T23:07:21+00:00",
  "point": {
   "lat": 39.515,
   "lon": 2.565,
@@ -14,394 +14,6 @@
   "pressure": "hPa"
  },
  "days": [
-  {
-   "date": "2026-12-14",
-   "regime": {
-    "code": "NORTH",
-    "name": "Northerly (Tramuntana / Mestral)",
-    "clim_key": "Northerly (NW-N-NNE, Tramuntana/Mestral)",
-    "color": "#64B5F6",
-    "why": "11-16 h mean 8.0 kt from 306°; 07-10 h 1.5 kt from 345°",
-    "mean_spd": 8.0,
-    "mean_dir": 305.7,
-    "morning_dir": 344.6,
-    "morning_spd": 1.5
-   },
-   "headline": "Northerly (Tramuntana / Mestral): 8 kt avg from NW (306°) 11-16 h, persistent back (left). Favoured: left. Confidence high.",
-   "flags": {
-    "dir_11": 313,
-    "dir_16": 296,
-    "dir_change_race": -17,
-    "max_hourly_step": 11,
-    "spd_min": 7.0,
-    "spd_max": 9.0,
-    "spd_trend": 0.2,
-    "transition": false,
-    "pmsl_change_8_18": 0.4,
-    "arome_gust_factor": 1.59,
-    "front_risk": false,
-    "land_tmax_12_15": 17.0,
-    "sst": 17.8,
-    "dT_land_sea": -0.8,
-    "offshore_component_09_11_kt": 1.0,
-    "sb_index": null,
-    "sea_breeze_potential": "none (land not warmer than sea)",
-    "air_minus_sea": -1.5,
-    "stability": "near-neutral",
-    "cloud_mean_race": 0.0
-   },
-   "evolution": [
-    "11:00 7 kt (g11) NW 313°",
-    "12:00 9 kt (g13) NW 311°",
-    "13:00 7 kt (g14) WNW 300°",
-    "14:00 9 kt (g13) NW 309°",
-    "15:00 8 kt (g13) NW 305°",
-    "16:00 8 kt (g12) WNW 296°"
-   ],
-   "interpretation": [
-    "Offshore northerly: gusty and shifty near shore, flatter water close in; expect the wind to ease or back late if the gradient weakens (watch AROME trend).",
-    "Land-sea contrast: inland max 17.0 °C vs sea 17.8 °C (ΔT -0.8 °C); morning offshore component 1.0 kt → sea-breeze potential none (land not warmer than sea).",
-    "Over the water: air -1.5 °C vs sea → near-neutral.",
-    "History (Northerly (Tramuntana / Mestral), AROME 6-10 kt, 58 days, Oct-Mar since 2022-11): buoy averaged 11.23 kt (q25-q75 9.51-12.29, n=12) when AROME said 7.72 kt (median of all 58 days). LEPA airport averaged 10.35 kt (n=58). Direction 11→15 h at the buoy: veer 50% / back 25% / steady 25% (n=4)."
-   ],
-   "strategy": {
-    "pattern": "persistent back (left)",
-    "text": "AROME trends 17° left (back) from 11 to 16 h: play it as persistent, sail the headed tack first toward the new wind, don't overstand.",
-    "history_bias": "History leans VEER: 50% of analog days veered >5° 11→15 h, 25% backed.",
-    "favoured_side": "left",
-    "side_text": "Favoured side: LEFT. Offshore wind: puffs come off the Serra/Na Burgesa valleys in streaks; look upwind for dark patches, expect more pressure and bigger shifts nearer the shore. (inference)",
-    "start": "Check line bias with transits several times; in a persistent shift start at the end nearer the new wind, even if it is slightly unfavoured. In oscillations, start where you can tack onto the lifted tack freely.",
-    "windward_mark": "Expected drift to the left (persistent): approach on the tack that keeps you inside the shift, and tack short of the layline (it moves)."
-   },
-   "confidence": {
-    "level": "high",
-    "score": 3,
-    "why": [
-     "AROME HD vs AROME France 11-16 h: mean |Δspeed| 1.4 kt, |Δdir| 12°",
-     "AROME HD historical error in this regime at the buoy (Oct-Mar 11-16 h): MAE 2.7 kt, bias -0.1 kt, dir MAE 20.0° (n=107)"
-    ]
-   },
-   "expected_observed": {
-    "lo": 9.8,
-    "mid": 11.0,
-    "hi": 12.6,
-    "ratio": {
-     "n": 12,
-     "median": 1.37,
-     "q25": 1.23,
-     "q75": 1.57
-    },
-    "text": "AROME 11-16 h mean 8.0 kt × historical ratio of buoy-observed to AROME-Portals (q25 1.23, median 1.37, q75 1.57, n=12 days). Hourly AROME range 7.0-9.0 kt. This is open-bay (SOCIB buoy) wind; inshore Portals usually reads lighter."
-   },
-   "analogs": {
-    "label": "Northerly (Tramuntana / Mestral), AROME 6-10 kt",
-    "stats": {
-     "days": 58,
-     "arome_spd": {
-      "n": 58,
-      "median": 7.72,
-      "q25": 7.03,
-      "q75": 8.26
-     },
-     "buoy_spd": {
-      "n": 12,
-      "median": 11.23,
-      "q25": 9.51,
-      "q75": 12.29
-     },
-     "buoy_max_hourly": {
-      "n": 12,
-      "median": 14.08,
-      "q25": 13.53,
-      "q75": 15.87
-     },
-     "buoy_gust_factor": {
-      "n": 12,
-      "median": 1.11,
-      "q25": 1.08,
-      "q75": 1.13
-     },
-     "buoy_over_arome_ratio": {
-      "n": 12,
-      "median": 0.95,
-      "q25": 0.91,
-      "q75": 1.07
-     },
-     "buoy_over_arome_portals_ratio": {
-      "n": 12,
-      "median": 1.37,
-      "q25": 1.23,
-      "q75": 1.57
-     },
-     "dir_err_buoy_minus_arome": {
-      "n": 6,
-      "median": 2.45,
-      "q25": -2.85,
-      "q75": 13.15
-     },
-     "lepa_spd": {
-      "n": 58,
-      "median": 10.35,
-      "q25": 8.31,
-      "q75": 12.0
-     },
-     "buoy_trend_15_minus_11": {
-      "n": 4,
-      "median": 6.4,
-      "q25": -16.53,
-      "q75": 28.7
-     },
-     "trend_split_pct": {
-      "veer": 50,
-      "back": 25,
-      "steady": 25
-     }
-    }
-   },
-   "climatology": {
-    "shift": {
-     "std": 10.1,
-     "p2p": 22.6,
-     "period": 58.0,
-     "trend": -7.3
-    },
-    "arome_hd_skill": {
-     "n": 107,
-     "bias_kt": -0.1,
-     "mae_kt": 2.7,
-     "dir_bias": 0.0,
-     "dir_mae": 20.0
-    },
-    "diurnal_buoy": {
-     "8": [
-      11.0,
-      355.0
-     ],
-     "9": [
-      10.5,
-      356.0
-     ],
-     "10": [
-      10.3,
-      354.0
-     ],
-     "11": [
-      11.2,
-      337.0
-     ],
-     "12": [
-      11.9,
-      339.0
-     ],
-     "13": [
-      12.3,
-      334.0
-     ],
-     "14": [
-      12.6,
-      335.0
-     ],
-     "15": [
-      12.4,
-      331.0
-     ],
-     "16": [
-      12.0,
-      324.0
-     ],
-     "17": [
-      11.1,
-      334.0
-     ],
-     "18": [
-      11.2,
-      346.0
-     ]
-    }
-   },
-   "rig": {
-    "settings": [
-     {
-      "band": "6-10",
-      "rake_cm": 123.0,
-      "uppers_V": 16,
-      "lowers_D": 9,
-      "genoa": "V-6M"
-     },
-     {
-      "band": "10-15",
-      "rake_cm": 122.5,
-      "uppers_V": 18,
-      "lowers_D": 10,
-      "genoa": "V-6M"
-     }
-    ],
-    "notes": [
-     "Runner (burda): Gold Cup notes say mostly ~45-60 % of the scale; ease in lulls/chop, max in the top of the range.",
-     "Rake used at the Gold Cup: 122.5 (max loose), 122.0, 121.5 (windiest days).",
-     "Gold Cup shroud extremes: max tight 20 V / 12 D, max loose 14-15 V / 7-8 D."
-    ],
-    "source": "PLIS_PLAY_TUNING_TABLE.md; DRAGON_COACH.md Gold Cup notes; North Sails Dragon speed guide"
-   },
-   "hourly": [
-    {
-     "time": "08:00",
-     "spd": 1.0,
-     "gst": 3.9,
-     "dir": 360,
-     "compass": "N",
-     "temp": 14.3,
-     "cloud": 10,
-     "pmsl": 1027.0,
-     "src": "AROME HD",
-     "fr_dir": 351
-    },
-    {
-     "time": "09:00",
-     "spd": 1.4,
-     "gst": 1.6,
-     "dir": 270,
-     "compass": "W",
-     "temp": 14.3,
-     "cloud": 0,
-     "pmsl": 1027.3,
-     "src": "AROME HD",
-     "fr_dir": 261
-    },
-    {
-     "time": "10:00",
-     "spd": 1.5,
-     "gst": 3.9,
-     "dir": 157,
-     "compass": "SSE",
-     "temp": 14.8,
-     "cloud": 1,
-     "pmsl": 1027.8,
-     "src": "AROME HD",
-     "fr_dir": 163
-    },
-    {
-     "time": "11:00",
-     "spd": 7.4,
-     "gst": 10.7,
-     "dir": 313,
-     "compass": "NW",
-     "temp": 16.0,
-     "cloud": 0,
-     "pmsl": 1028.4,
-     "src": "AROME HD",
-     "fr_dir": 313
-    },
-    {
-     "time": "12:00",
-     "spd": 8.8,
-     "gst": 13.0,
-     "dir": 311,
-     "compass": "NW",
-     "temp": 16.1,
-     "cloud": 0,
-     "pmsl": 1028.1,
-     "src": "AROME HD",
-     "fr_dir": 299
-    },
-    {
-     "time": "13:00",
-     "spd": 7.0,
-     "gst": 13.8,
-     "dir": 300,
-     "compass": "WNW",
-     "temp": 16.4,
-     "cloud": 0,
-     "pmsl": 1027.4,
-     "src": "AROME HD",
-     "fr_dir": 282
-    },
-    {
-     "time": "14:00",
-     "spd": 9.0,
-     "gst": 13.4,
-     "dir": 309,
-     "compass": "NW",
-     "temp": 16.4,
-     "cloud": 0,
-     "pmsl": 1027.0,
-     "src": "AROME HD",
-     "fr_dir": 297
-    },
-    {
-     "time": "15:00",
-     "spd": 8.5,
-     "gst": 13.2,
-     "dir": 305,
-     "compass": "NW",
-     "temp": 16.3,
-     "cloud": 0,
-     "pmsl": 1026.6,
-     "src": "AROME HD",
-     "fr_dir": 290
-    },
-    {
-     "time": "16:00",
-     "spd": 7.6,
-     "gst": 12.2,
-     "dir": 296,
-     "compass": "WNW",
-     "temp": 16.4,
-     "cloud": 0,
-     "pmsl": 1026.7,
-     "src": "AROME HD",
-     "fr_dir": 280
-    },
-    {
-     "time": "17:00",
-     "spd": 6.5,
-     "gst": 11.5,
-     "dir": 293,
-     "compass": "WNW",
-     "temp": 15.9,
-     "cloud": 0,
-     "pmsl": 1027.3,
-     "src": "AROME HD",
-     "fr_dir": 274
-    },
-    {
-     "time": "18:00",
-     "spd": 6.1,
-     "gst": 9.1,
-     "dir": 279,
-     "compass": "W",
-     "temp": 15.3,
-     "cloud": 0,
-     "pmsl": 1027.4,
-     "src": "AROME HD",
-     "fr_dir": 268
-    },
-    {
-     "time": "19:00",
-     "spd": 5.3,
-     "gst": 8.6,
-     "dir": 287,
-     "compass": "WNW",
-     "temp": 14.7,
-     "cloud": 0,
-     "pmsl": 1027.6,
-     "src": "AROME HD",
-     "fr_dir": 289
-    },
-    {
-     "time": "20:00",
-     "spd": 3.5,
-     "gst": 7.4,
-     "dir": 289,
-     "compass": "WNW",
-     "temp": 14.0,
-     "cloud": 0,
-     "pmsl": 1028.1,
-     "src": "AROME HD",
-     "fr_dir": 270
-    }
-   ]
-  },
   {
    "date": "2026-12-15",
    "regime": {
@@ -791,6 +403,397 @@
      "fr_dir": 320
     }
    ]
+  },
+  {
+   "date": "2026-12-16",
+   "regime": {
+    "code": "SOUTH_SYN",
+    "name": "Synoptic S-SE-SW (Xaloc / Migjorn / Llebeig)",
+    "clim_key": "Synoptic S-SE-SW (Xaloc/Migjorn)",
+    "color": "#F2C14E",
+    "why": "11-16 h mean 5.4 kt from 138°; 07-10 h 7.4 kt from 49°",
+    "mean_spd": 5.4,
+    "mean_dir": 138.2,
+    "morning_dir": 48.7,
+    "morning_spd": 7.4
+   },
+   "headline": "Synoptic S-SE-SW (Xaloc / Migjorn / Llebeig): 5 kt avg from SE (138°) 11-16 h, TRANSITION day. Favoured: right. Confidence low.",
+   "flags": {
+    "dir_11": 59,
+    "dir_16": 188,
+    "dir_change_race": 129,
+    "max_hourly_step": 129,
+    "spd_min": 1.8,
+    "spd_max": 6.7,
+    "spd_trend": 0.6,
+    "transition": true,
+    "pmsl_change_8_18": -3.8,
+    "arome_gust_factor": 1.41,
+    "front_risk": true,
+    "land_tmax_12_15": 17.5,
+    "sst": 17.6,
+    "dT_land_sea": -0.1,
+    "offshore_component_09_11_kt": 6.0,
+    "sb_index": null,
+    "sea_breeze_potential": "none (land not warmer than sea)",
+    "air_minus_sea": -1.2,
+    "stability": "near-neutral",
+    "cloud_mean_race": 100.0
+   },
+   "evolution": [
+    "11:00 6 kt (g10) ENE 59°",
+    "12:00 5 kt (g8) ENE 66°",
+    "13:00 2 kt (g7) ESE 108°",
+    "14:00 7 kt (g9) SSW 195°",
+    "15:00 6 kt (g9) SSW 195°",
+    "16:00 7 kt (g9) S 188°"
+   ],
+   "interpretation": [
+    "Synoptic southerly: onshore, steady direction (AROME dir MAE 8° historically), AROME historically over-forecasts by ~2 kt at the buoy.",
+    "Land-sea contrast: inland max 17.5 °C vs sea 17.6 °C (ΔT -0.1 °C); morning offshore component 6.0 kt → sea-breeze potential none (land not warmer than sea).",
+    "Over the water: air -1.2 °C vs sea → near-neutral.",
+    "Front/instability warning: MSL pressure change 08→18 h -3.8 hPa, AROME gust factor 1.41.",
+    "History (Synoptic S-SE-SW (Xaloc / Migjorn / Llebeig) (all speeds; fewer than 8 buoy days in the 0-6 kt band), 112 days, Oct-Mar since 2022-11): buoy averaged 10.23 kt (q25-q75 5.55-13.97, n=19) when AROME said 7.79 kt (median of all 112 days). LEPA airport averaged 9.22 kt (n=112). Direction 11→15 h at the buoy: veer 60% / back 30% / steady 10% (n=10)."
+   ],
+   "strategy": {
+    "pattern": "transition",
+    "text": "AROME has the wind changing character during racing (direction change +129° 11→16 h, max hourly step 129°). Treat as a transition day: new wind arrives from one side, expect a postponement or a big one-way shift.",
+    "history_bias": "History leans VEER: 60% of analog days veered >5° 11→15 h, 30% backed.",
+    "favoured_side": "right",
+    "side_text": "Favoured side: RIGHT. Onshore synoptic wind with fetch: chop builds, little geographic shift except near the shore. (inference)",
+    "start": "Transition: delay committing. In the sequence watch the new wind's side (webcams/stations upwind); start at the end nearer it and keep clear air to tack.",
+    "windward_mark": "Don't take a layline early; the mark can swing a long way. Stay between the fleet and the new wind."
+   },
+   "confidence": {
+    "level": "low",
+    "score": 0,
+    "why": [
+     "AROME HD vs AROME France 11-16 h: mean |Δspeed| 0.7 kt, |Δdir| 4°",
+     "transition in the race window",
+     "front/instability flags (pressure change ≥3 hPa or AROME gust factor ≥1.6)",
+     "AROME HD historical error in this regime at the buoy (Oct-Mar 11-16 h): MAE 2.9 kt, bias +2.0 kt, dir MAE 8.0° (n=64)"
+    ]
+   },
+   "expected_observed": {
+    "lo": 5.5,
+    "mid": 6.4,
+    "hi": 7.2,
+    "ratio": {
+     "n": 19,
+     "median": 1.19,
+     "q25": 1.02,
+     "q75": 1.34
+    },
+    "text": "AROME 11-16 h mean 5.4 kt × historical ratio of buoy-observed to AROME-Portals (q25 1.02, median 1.19, q75 1.34, n=19 days). Hourly AROME range 1.8-6.7 kt. This is open-bay (SOCIB buoy) wind; inshore Portals usually reads lighter."
+   },
+   "analogs": {
+    "label": "Synoptic S-SE-SW (Xaloc / Migjorn / Llebeig) (all speeds; fewer than 8 buoy days in the 0-6 kt band)",
+    "stats": {
+     "days": 112,
+     "arome_spd": {
+      "n": 112,
+      "median": 7.79,
+      "q25": 4.93,
+      "q75": 11.28
+     },
+     "buoy_spd": {
+      "n": 19,
+      "median": 10.23,
+      "q25": 5.55,
+      "q75": 13.97
+     },
+     "buoy_max_hourly": {
+      "n": 19,
+      "median": 11.53,
+      "q25": 8.37,
+      "q75": 15.88
+     },
+     "buoy_gust_factor": {
+      "n": 19,
+      "median": 1.1,
+      "q25": 1.07,
+      "q75": 1.11
+     },
+     "buoy_over_arome_ratio": {
+      "n": 19,
+      "median": 0.96,
+      "q25": 0.93,
+      "q75": 1.19
+     },
+     "buoy_over_arome_portals_ratio": {
+      "n": 19,
+      "median": 1.19,
+      "q25": 1.02,
+      "q75": 1.34
+     },
+     "dir_err_buoy_minus_arome": {
+      "n": 15,
+      "median": 0.2,
+      "q25": -17.9,
+      "q75": 107.8
+     },
+     "lepa_spd": {
+      "n": 112,
+      "median": 9.22,
+      "q25": 4.88,
+      "q75": 12.3
+     },
+     "buoy_trend_15_minus_11": {
+      "n": 10,
+      "median": 5.55,
+      "q25": -8.27,
+      "q75": 91.1
+     },
+     "trend_split_pct": {
+      "veer": 60,
+      "back": 30,
+      "steady": 10
+     }
+    }
+   },
+   "climatology": {
+    "shift": {
+     "std": 5.9,
+     "p2p": 13.4,
+     "period": 46.5,
+     "trend": 2.1
+    },
+    "arome_hd_skill": {
+     "n": 64,
+     "bias_kt": 2.0,
+     "mae_kt": 2.9,
+     "dir_bias": 2.0,
+     "dir_mae": 8.0
+    },
+    "diurnal_buoy": {
+     "8": [
+      11.1,
+      237.0
+     ],
+     "9": [
+      11.5,
+      230.0
+     ],
+     "10": [
+      11.3,
+      227.0
+     ],
+     "11": [
+      12.7,
+      224.0
+     ],
+     "12": [
+      14.2,
+      222.0
+     ],
+     "13": [
+      13.5,
+      228.0
+     ],
+     "14": [
+      13.8,
+      225.0
+     ],
+     "15": [
+      13.0,
+      223.0
+     ],
+     "16": [
+      13.5,
+      221.0
+     ],
+     "17": [
+      13.4,
+      225.0
+     ],
+     "18": [
+      13.0,
+      228.0
+     ]
+    }
+   },
+   "rig": {
+    "settings": [
+     {
+      "band": "0-6",
+      "rake_cm": 123.0,
+      "uppers_V": 14,
+      "lowers_D": "loose",
+      "genoa": "V-6M"
+     },
+     {
+      "band": "6-10",
+      "rake_cm": 123.0,
+      "uppers_V": 16,
+      "lowers_D": 9,
+      "genoa": "V-6M"
+     }
+    ],
+    "notes": [
+     "Runner (burda): Gold Cup notes say mostly ~45-60 % of the scale; ease in lulls/chop, max in the top of the range.",
+     "Rake used at the Gold Cup: 122.5 (max loose), 122.0, 121.5 (windiest days).",
+     "Gold Cup shroud extremes: max tight 20 V / 12 D, max loose 14-15 V / 7-8 D."
+    ],
+    "source": "PLIS_PLAY_TUNING_TABLE.md; DRAGON_COACH.md Gold Cup notes; North Sails Dragon speed guide"
+   },
+   "hourly": [
+    {
+     "time": "08:00",
+     "spd": 7.5,
+     "gst": 9.7,
+     "dir": 53,
+     "compass": "NE",
+     "temp": 15.1,
+     "cloud": 100,
+     "pmsl": 1029.7,
+     "src": "AROME HD",
+     "fr_dir": 41
+    },
+    {
+     "time": "09:00",
+     "spd": 7.8,
+     "gst": 10.3,
+     "dir": 46,
+     "compass": "NE",
+     "temp": 15.1,
+     "cloud": 100,
+     "pmsl": 1029.9,
+     "src": "AROME HD",
+     "fr_dir": 37
+    },
+    {
+     "time": "10:00",
+     "spd": 7.5,
+     "gst": 10.3,
+     "dir": 55,
+     "compass": "NE",
+     "temp": 15.2,
+     "cloud": 100,
+     "pmsl": 1030.0,
+     "src": "AROME HD",
+     "fr_dir": 46
+    },
+    {
+     "time": "11:00",
+     "spd": 6.1,
+     "gst": 9.9,
+     "dir": 59,
+     "compass": "ENE",
+     "temp": 15.3,
+     "cloud": 100,
+     "pmsl": 1030.1,
+     "src": "AROME HD",
+     "fr_dir": 54
+    },
+    {
+     "time": "12:00",
+     "spd": 5.3,
+     "gst": 8.4,
+     "dir": 66,
+     "compass": "ENE",
+     "temp": 15.7,
+     "cloud": 100,
+     "pmsl": 1029.4,
+     "src": "AROME HD",
+     "fr_dir": 60
+    },
+    {
+     "time": "13:00",
+     "spd": 1.8,
+     "gst": 7.2,
+     "dir": 108,
+     "compass": "ESE",
+     "temp": 16.2,
+     "cloud": 100,
+     "pmsl": 1028.4,
+     "src": "AROME HD",
+     "fr_dir": 66
+    },
+    {
+     "time": "14:00",
+     "spd": 6.6,
+     "gst": 8.7,
+     "dir": 195,
+     "compass": "SSW",
+     "temp": 17.0,
+     "cloud": 100,
+     "pmsl": 1027.7,
+     "src": "AROME HD",
+     "fr_dir": 193
+    },
+    {
+     "time": "15:00",
+     "spd": 5.8,
+     "gst": 8.6,
+     "dir": 195,
+     "compass": "SSW",
+     "temp": 17.1,
+     "cloud": 100,
+     "pmsl": 1027.0,
+     "src": "AROME HD",
+     "fr_dir": 198
+    },
+    {
+     "time": "16:00",
+     "spd": 6.7,
+     "gst": 8.6,
+     "dir": 188,
+     "compass": "S",
+     "temp": 17.2,
+     "cloud": 100,
+     "pmsl": 1026.7,
+     "src": "AROME HD",
+     "fr_dir": 191
+    },
+    {
+     "time": "17:00",
+     "spd": 6.8,
+     "gst": 8.7,
+     "dir": 180,
+     "compass": "S",
+     "temp": 17.3,
+     "cloud": 100,
+     "pmsl": 1026.3,
+     "src": "AROME HD",
+     "fr_dir": 183
+    },
+    {
+     "time": "18:00",
+     "spd": 6.5,
+     "gst": 8.6,
+     "dir": 173,
+     "compass": "S",
+     "temp": 17.3,
+     "cloud": 100,
+     "pmsl": 1025.9,
+     "src": "AROME HD",
+     "fr_dir": 174
+    },
+    {
+     "time": "19:00",
+     "spd": 8.6,
+     "gst": 10.5,
+     "dir": 167,
+     "compass": "SSE",
+     "temp": 17.3,
+     "cloud": 100,
+     "pmsl": 1025.8,
+     "src": "AROME HD",
+     "fr_dir": 168
+    },
+    {
+     "time": "20:00",
+     "spd": null,
+     "gst": null,
+     "dir": null,
+     "compass": null,
+     "temp": null,
+     "cloud": null,
+     "pmsl": null,
+     "src": null,
+     "fr_dir": null
+    }
+   ]
   }
  ],
  "sources": [
@@ -819,5 +822,5 @@
    "url": "https://github.com/ccarbajal1984/capa-wind/blob/main/docs/KNOWLEDGE.md"
   }
  ],
- "arome_sig": "45|1797444000|1797444000|8.6|167"
+ "arome_sig": "44|1797444000|1797444000|8.6|167"
 }
