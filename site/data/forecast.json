@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-14T05:57:28+00:00",
- "fetched_utc": "2026-12-14T05:57:28+00:00",
+ "generated_utc": "2026-12-14T06:01:33+00:00",
+ "fetched_utc": "2026-12-14T06:01:33+00:00",
  "point": {
   "lat": 39.515,
   "lon": 2.565,
@@ -48,7 +48,7 @@
     "sea_breeze_potential": "none (land not warmer than sea)",
     "air_minus_sea": -1.5,
     "stability": "near-neutral",
-    "cloud_mean_race": 5.0
+    "cloud_mean_race": 0.0
    },
    "evolution": [
     "11:00 8 kt (g12) NW 311°",
@@ -251,7 +251,7 @@
      "dir": 302,
      "compass": "WNW",
      "temp": 14.7,
-     "cloud": 27,
+     "cloud": 23,
      "pmsl": 1027.1,
      "src": "AROME HD",
      "fr_dir": 328
@@ -263,7 +263,7 @@
      "dir": 302,
      "compass": "WNW",
      "temp": 14.6,
-     "cloud": 2,
+     "cloud": 4,
      "pmsl": 1027.4,
      "src": "AROME HD",
      "fr_dir": 320
@@ -335,7 +335,7 @@
      "dir": 303,
      "compass": "WNW",
      "temp": 16.2,
-     "cloud": 5,
+     "cloud": 0,
      "pmsl": 1026.5,
      "src": "AROME HD",
      "fr_dir": 296
@@ -347,7 +347,7 @@
      "dir": 304,
      "compass": "NW",
      "temp": 16.1,
-     "cloud": 25,
+     "cloud": 0,
      "pmsl": 1026.8,
      "src": "AROME HD",
      "fr_dir": 292
@@ -359,7 +359,7 @@
      "dir": 300,
      "compass": "WNW",
      "temp": 15.7,
-     "cloud": 1,
+     "cloud": 5,
      "pmsl": 1027.0,
      "src": "AROME HD",
      "fr_dir": 278
@@ -773,7 +773,7 @@
      "dir": 294,
      "compass": "WNW",
      "temp": 15.7,
-     "cloud": 1,
+     "cloud": 0,
      "pmsl": 1029.6,
      "src": "AROME HD",
      "fr_dir": 306
@@ -785,7 +785,7 @@
      "dir": 298,
      "compass": "WNW",
      "temp": 15.1,
-     "cloud": 100,
+     "cloud": 21,
      "pmsl": 1029.9,
      "src": "AROME HD",
      "fr_dir": 317
@@ -819,5 +819,5 @@
    "url": "https://github.com/ccarbajal1984/capa-wind/blob/main/docs/KNOWLEDGE.md"
   }
  ],
- "arome_sig": "48|1797393600|1797393600|6.8|53"
+ "arome_sig": "48|1797397200|1797397200|7.6|46"
 }
