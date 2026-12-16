@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-16T03:02:36+00:00",
- "fetched_utc": "2026-12-16T03:02:36+00:00",
+ "generated_utc": "2026-12-16T04:02:11+00:00",
+ "fetched_utc": "2026-12-16T04:02:11+00:00",
  "point": {
   "lat": 39.515,
   "lon": 2.565,
@@ -37,12 +37,12 @@
     "spd_max": 7.9,
     "spd_trend": -1.0,
     "transition": true,
-    "pmsl_change_8_18": -4.1,
+    "pmsl_change_8_18": -4.2,
     "arome_gust_factor": 1.48,
     "front_risk": true,
-    "land_tmax_12_15": 17.1,
+    "land_tmax_12_15": 17.2,
     "sst": 17.6,
-    "dT_land_sea": -0.5,
+    "dT_land_sea": -0.4,
     "offshore_component_09_11_kt": 5.4,
     "sb_index": null,
     "sea_breeze_potential": "none (land not warmer than sea)",
@@ -60,9 +60,9 @@
    ],
    "interpretation": [
     "Synoptic southerly: onshore, steady direction (AROME dir MAE 8° historically), AROME historically over-forecasts by ~2 kt at the buoy.",
-    "Land-sea contrast: inland max 17.1 °C vs sea 17.6 °C (ΔT -0.5 °C); morning offshore component 5.4 kt → sea-breeze potential none (land not warmer than sea).",
+    "Land-sea contrast: inland max 17.2 °C vs sea 17.6 °C (ΔT -0.4 °C); morning offshore component 5.4 kt → sea-breeze potential none (land not warmer than sea).",
     "Over the water: air -1.6 °C vs sea → near-neutral.",
-    "Front/instability warning: MSL pressure change 08→18 h -4.1 hPa, AROME gust factor 1.48.",
+    "Front/instability warning: MSL pressure change 08→18 h -4.2 hPa, AROME gust factor 1.48.",
     "History (Synoptic S-SE-SW (Xaloc / Migjorn / Llebeig) (all speeds; fewer than 8 buoy days in the 0-6 kt band), 112 days, Oct-Mar since 2022-11): buoy averaged 10.23 kt (q25-q75 5.55-13.97, n=19) when AROME said 7.79 kt (median of all 112 days). LEPA airport averaged 9.22 kt (n=112). Direction 11→15 h at the buoy: veer 60% / back 30% / steady 10% (n=10)."
    ],
    "strategy": {
@@ -78,7 +78,7 @@
     "level": "low",
     "score": 0,
     "why": [
-     "AROME HD vs AROME France 11-16 h: mean |Δspeed| 0.8 kt, |Δdir| 3°",
+     "AROME HD vs AROME France 11-16 h: mean |Δspeed| 0.7 kt, |Δdir| 3°",
      "transition in the race window",
      "front/instability flags (pressure change ≥3 hPa or AROME gust factor ≥1.6)",
      "AROME HD historical error in this regime at the buoy (Oct-Mar 11-16 h): MAE 2.9 kt, bias +2.0 kt, dir MAE 8.0° (n=64)"
@@ -255,9 +255,9 @@
      "compass": "NE",
      "temp": 14.7,
      "cloud": 100,
-     "pmsl": 1030.2,
+     "pmsl": 1030.3,
      "src": "AROME HD",
-     "fr_dir": 35
+     "fr_dir": 36
     },
     {
      "time": "09:00",
@@ -267,9 +267,9 @@
      "compass": "NE",
      "temp": 14.8,
      "cloud": 100,
-     "pmsl": 1030.3,
+     "pmsl": 1030.4,
      "src": "AROME HD",
-     "fr_dir": 38
+     "fr_dir": 40
     },
     {
      "time": "10:00",
@@ -291,7 +291,7 @@
      "compass": "ENE",
      "temp": 15.1,
      "cloud": 100,
-     "pmsl": 1030.4,
+     "pmsl": 1030.3,
      "src": "AROME HD",
      "fr_dir": 57
     },
@@ -303,9 +303,9 @@
      "compass": "ENE",
      "temp": 15.4,
      "cloud": 100,
-     "pmsl": 1029.9,
+     "pmsl": 1029.7,
      "src": "AROME HD",
-     "fr_dir": 74
+     "fr_dir": 75
     },
     {
      "time": "13:00",
@@ -314,8 +314,8 @@
      "dir": 90,
      "compass": "E",
      "temp": 15.6,
-     "cloud": 100,
-     "pmsl": 1028.8,
+     "cloud": 99,
+     "pmsl": 1028.7,
      "src": "AROME HD",
      "fr_dir": 94
     },
@@ -327,9 +327,9 @@
      "compass": "S",
      "temp": 16.6,
      "cloud": 100,
-     "pmsl": 1027.9,
+     "pmsl": 1027.8,
      "src": "AROME HD",
-     "fr_dir": 183
+     "fr_dir": 187
     },
     {
      "time": "15:00",
@@ -339,9 +339,9 @@
      "compass": "SSW",
      "temp": 16.6,
      "cloud": 100,
-     "pmsl": 1027.3,
+     "pmsl": 1027.2,
      "src": "AROME HD",
-     "fr_dir": 197
+     "fr_dir": 201
     },
     {
      "time": "16:00",
@@ -350,10 +350,10 @@
      "dir": 203,
      "compass": "SSW",
      "temp": 16.8,
-     "cloud": 98,
-     "pmsl": 1027.0,
+     "cloud": 100,
+     "pmsl": 1026.9,
      "src": "AROME HD",
-     "fr_dir": 201
+     "fr_dir": 209
     },
     {
      "time": "17:00",
@@ -365,7 +365,7 @@
      "cloud": 100,
      "pmsl": 1026.5,
      "src": "AROME HD",
-     "fr_dir": 196
+     "fr_dir": 198
     },
     {
      "time": "18:00",
@@ -377,7 +377,7 @@
      "cloud": 100,
      "pmsl": 1026.1,
      "src": "AROME HD",
-     "fr_dir": 198
+     "fr_dir": 215
     },
     {
      "time": "19:00",
@@ -386,10 +386,10 @@
      "dir": 214,
      "compass": "SW",
      "temp": 17.0,
-     "cloud": 78,
-     "pmsl": 1026.1,
+     "cloud": 100,
+     "pmsl": 1025.8,
      "src": "AROME HD",
-     "fr_dir": 202
+     "fr_dir": 234
     },
     {
      "time": "20:00",
@@ -398,10 +398,10 @@
      "dir": 198,
      "compass": "SSW",
      "temp": 16.9,
-     "cloud": 25,
-     "pmsl": 1025.8,
+     "cloud": 100,
+     "pmsl": 1025.5,
      "src": "AROME HD",
-     "fr_dir": 185
+     "fr_dir": 216
     }
    ]
   },
@@ -431,9 +431,9 @@
     "pmsl_change_8_18": -7.0,
     "arome_gust_factor": 1.43,
     "front_risk": true,
-    "land_tmax_12_15": 17.4,
+    "land_tmax_12_15": 17.6,
     "sst": 17.6,
-    "dT_land_sea": -0.2,
+    "dT_land_sea": 0.0,
     "offshore_component_09_11_kt": 5.4,
     "sb_index": null,
     "sea_breeze_potential": "none (land not warmer than sea)",
@@ -451,7 +451,7 @@
    ],
    "interpretation": [
     "Sea-breeze day per AROME: morning ENE land breeze, then S-SW filling. Climatology (buoy, winter): calm patch ~11 h, ~215° from 12 h, peak ~8.5 kt at 14 h.",
-    "Land-sea contrast: inland max 17.4 °C vs sea 17.6 °C (ΔT -0.2 °C); morning offshore component 5.4 kt → sea-breeze potential none (land not warmer than sea).",
+    "Land-sea contrast: inland max 17.6 °C vs sea 17.6 °C (ΔT +0.0 °C); morning offshore component 5.4 kt → sea-breeze potential none (land not warmer than sea).",
     "Over the water: air -0.9 °C vs sea → near-neutral.",
     "Front/instability warning: MSL pressure change 08→18 h -7.0 hPa, AROME gust factor 1.43.",
     "Cloud 100% during racing — heavy cloud weakens or delays the thermal.",
@@ -470,7 +470,7 @@
     "level": "low",
     "score": 1,
     "why": [
-     "AROME HD vs AROME France 11-16 h: mean |Δspeed| 2.9 kt, |Δdir| 20°",
+     "AROME HD vs AROME France 11-16 h: mean |Δspeed| 2.1 kt, |Δdir| 7°",
      "transition in the race window",
      "front/instability flags (pressure change ≥3 hPa or AROME gust factor ≥1.6)",
      "AROME HD historical error in this regime at the buoy (Oct-Mar 11-16 h): MAE 2.1 kt, bias -0.7 kt, dir MAE 20.0° (n=230)"
@@ -648,9 +648,9 @@
      "compass": "ENE",
      "temp": 14.3,
      "cloud": 100,
-     "pmsl": 1018.5,
+     "pmsl": 1018.7,
      "src": "AROME HD",
-     "fr_dir": 46
+     "fr_dir": 44
     },
     {
      "time": "09:00",
@@ -660,9 +660,9 @@
      "compass": "ENE",
      "temp": 14.2,
      "cloud": 100,
-     "pmsl": 1017.9,
+     "pmsl": 1018.2,
      "src": "AROME HD",
-     "fr_dir": 45
+     "fr_dir": 44
     },
     {
      "time": "10:00",
@@ -672,9 +672,9 @@
      "compass": "ENE",
      "temp": 14.6,
      "cloud": 100,
-     "pmsl": 1017.3,
+     "pmsl": 1017.8,
      "src": "AROME HD",
-     "fr_dir": 63
+     "fr_dir": 58
     },
     {
      "time": "11:00",
@@ -684,9 +684,9 @@
      "compass": "ENE",
      "temp": 14.9,
      "cloud": 100,
-     "pmsl": 1017.2,
+     "pmsl": 1017.4,
      "src": "AROME HD",
-     "fr_dir": 75
+     "fr_dir": 54
     },
     {
      "time": "12:00",
@@ -696,9 +696,9 @@
      "compass": "SSW",
      "temp": 17.7,
      "cloud": 100,
-     "pmsl": 1016.2,
+     "pmsl": 1016.6,
      "src": "AROME HD",
-     "fr_dir": 204
+     "fr_dir": 173
     },
     {
      "time": "13:00",
@@ -708,9 +708,9 @@
      "compass": "SW",
      "temp": 17.6,
      "cloud": 100,
-     "pmsl": 1014.6,
+     "pmsl": 1015.4,
      "src": "AROME HD",
-     "fr_dir": 213
+     "fr_dir": 218
     },
     {
      "time": "14:00",
@@ -720,9 +720,9 @@
      "compass": "SW",
      "temp": 17.4,
      "cloud": 100,
-     "pmsl": 1013.2,
+     "pmsl": 1014.2,
      "src": "AROME HD",
-     "fr_dir": 202
+     "fr_dir": 229
     },
     {
      "time": "15:00",
@@ -732,9 +732,9 @@
      "compass": "SSW",
      "temp": 15.9,
      "cloud": 100,
-     "pmsl": 1012.4,
+     "pmsl": 1013.4,
      "src": "AROME HD",
-     "fr_dir": 208
+     "fr_dir": 200
     },
     {
      "time": "16:00",
@@ -744,9 +744,9 @@
      "compass": "SSW",
      "temp": 16.6,
      "cloud": 100,
-     "pmsl": 1012.4,
+     "pmsl": 1012.7,
      "src": "AROME HD",
-     "fr_dir": 257
+     "fr_dir": 204
     },
     {
      "time": "17:00",
@@ -755,10 +755,10 @@
      "dir": 211,
      "compass": "SSW",
      "temp": 17.4,
-     "cloud": 3,
-     "pmsl": 1011.5,
+     "cloud": 100,
+     "pmsl": 1011.6,
      "src": "AROME HD",
-     "fr_dir": 259
+     "fr_dir": 213
     },
     {
      "time": "18:00",
@@ -767,10 +767,10 @@
      "dir": 223,
      "compass": "SW",
      "temp": 16.5,
-     "cloud": 17,
-     "pmsl": 1011.5,
+     "cloud": 100,
+     "pmsl": 1011.7,
      "src": "AROME HD",
-     "fr_dir": 244
+     "fr_dir": 235
     },
     {
      "time": "19:00",
@@ -779,10 +779,10 @@
      "dir": 236,
      "compass": "SW",
      "temp": 16.6,
-     "cloud": 0,
-     "pmsl": 1011.5,
+     "cloud": 100,
+     "pmsl": 1011.3,
      "src": "AROME HD",
-     "fr_dir": 247
+     "fr_dir": 236
     },
     {
      "time": "20:00",
@@ -791,10 +791,10 @@
      "dir": 254,
      "compass": "WSW",
      "temp": 16.5,
-     "cloud": 13,
-     "pmsl": 1011.3,
+     "cloud": 97,
+     "pmsl": 1011.6,
      "src": "AROME HD",
-     "fr_dir": 233
+     "fr_dir": 254
     }
    ]
   }
@@ -825,5 +825,5 @@
    "url": "https://github.com/ccarbajal1984/capa-wind/blob/main/docs/KNOWLEDGE.md"
   }
  ],
- "arome_sig": "48|1797559200|1797559200|17.7|261"
+ "arome_sig": "48|1797562800|1797562800|16.7|255"
 }
