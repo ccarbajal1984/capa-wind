@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-23T19:01:42+00:00",
- "fetched_utc": "2026-12-23T19:01:42+00:00",
+ "generated_utc": "2026-12-23T20:02:34+00:00",
+ "fetched_utc": "2026-12-23T20:02:34+00:00",
  "point": {
   "lat": 39.515,
   "lon": 2.565,
@@ -351,7 +351,7 @@
      "compass": "NNW",
      "temp": 14.6,
      "cloud": 0,
-     "pmsl": 1027.0,
+     "pmsl": 1026.9,
      "src": "AROME HD",
      "fr_dir": 349
     },
@@ -387,7 +387,7 @@
      "compass": "WNW",
      "temp": 13.4,
      "cloud": 38,
-     "pmsl": 1028.6,
+     "pmsl": 1028.5,
      "src": "AROME HD",
      "fr_dir": 276
     },
@@ -428,7 +428,7 @@
     "spd_max": 11.8,
     "spd_trend": 3.3,
     "transition": false,
-    "pmsl_change_8_18": 0.0,
+    "pmsl_change_8_18": -0.1,
     "arome_gust_factor": 1.47,
     "front_risk": false,
     "land_tmax_12_15": 16.4,
@@ -672,7 +672,7 @@
      "compass": "WNW",
      "temp": 15.1,
      "cloud": 0,
-     "pmsl": 1031.2,
+     "pmsl": 1031.3,
      "src": "AROME HD",
      "fr_dir": 279
     },
@@ -708,7 +708,7 @@
      "compass": "NW",
      "temp": 15.9,
      "cloud": 0,
-     "pmsl": 1030.0,
+     "pmsl": 1029.9,
      "src": "AROME HD",
      "fr_dir": 296
     },
@@ -720,7 +720,7 @@
      "compass": "NW",
      "temp": 15.8,
      "cloud": 21,
-     "pmsl": 1030.1,
+     "pmsl": 1030.0,
      "src": "AROME HD",
      "fr_dir": 299
     },
@@ -744,7 +744,7 @@
      "compass": "NW",
      "temp": 15.5,
      "cloud": 36,
-     "pmsl": 1029.6,
+     "pmsl": 1029.7,
      "src": "AROME HD",
      "fr_dir": 306
     },
@@ -756,7 +756,7 @@
      "compass": "WNW",
      "temp": 14.9,
      "cloud": 5,
-     "pmsl": 1029.9,
+     "pmsl": 1029.8,
      "src": "AROME HD",
      "fr_dir": 304
     },
@@ -768,7 +768,7 @@
      "compass": "W",
      "temp": 14.5,
      "cloud": 0,
-     "pmsl": 1029.9,
+     "pmsl": 1030.0,
      "src": "AROME HD",
      "fr_dir": 307
     },
@@ -780,7 +780,7 @@
      "compass": "WNW",
      "temp": 14.2,
      "cloud": 0,
-     "pmsl": 1030.3,
+     "pmsl": 1030.2,
      "src": "AROME HD",
      "fr_dir": 294
     }
@@ -813,5 +813,5 @@
    "url": "https://github.com/ccarbajal1984/capa-wind/blob/main/docs/KNOWLEDGE.md"
   }
  ],
- "arome_sig": "48|1798221600|1798221600|5.8|222"
+ "arome_sig": "47|1798221600|1798221600|5.8|222"
 }
