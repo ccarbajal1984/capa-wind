@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-28T18:57:18+00:00",
- "fetched_utc": "2026-12-28T18:57:18+00:00",
+ "generated_utc": "2026-12-28T19:01:45+00:00",
+ "fetched_utc": "2026-12-28T19:01:45+00:00",
  "point": {
   "lat": 39.515,
   "lon": 2.565,
@@ -373,7 +373,7 @@
      "dir": 294,
      "compass": "WNW",
      "temp": 15.2,
-     "cloud": 21,
+     "cloud": 41,
      "pmsl": 1025.0,
      "src": "AROME HD",
      "fr_dir": 278
@@ -385,7 +385,7 @@
      "dir": 288,
      "compass": "WNW",
      "temp": 14.8,
-     "cloud": 17,
+     "cloud": 26,
      "pmsl": 1025.4,
      "src": "AROME HD",
      "fr_dir": 283
@@ -397,7 +397,7 @@
      "dir": 286,
      "compass": "WNW",
      "temp": 14.4,
-     "cloud": 100,
+     "cloud": 87,
      "pmsl": 1025.9,
      "src": "AROME HD",
      "fr_dir": 250
@@ -775,7 +775,7 @@
      "dir": 281,
      "compass": "W",
      "temp": 15.2,
-     "cloud": 1,
+     "cloud": 0,
      "pmsl": 1025.5,
      "src": "AROME HD",
      "fr_dir": 297
@@ -787,7 +787,7 @@
      "dir": 293,
      "compass": "WNW",
      "temp": 14.5,
-     "cloud": 21,
+     "cloud": 28,
      "pmsl": 1025.5,
      "src": "AROME HD",
      "fr_dir": 308
@@ -821,5 +821,5 @@
    "url": "https://github.com/ccarbajal1984/capa-wind/blob/main/docs/KNOWLEDGE.md"
   }
  ],
- "arome_sig": "48|1798650000|1798650000|7.5|211"
+ "arome_sig": "48|1798653600|1798653600|7.2|221"
 }
