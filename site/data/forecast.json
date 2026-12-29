@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-29T12:02:20+00:00",
- "fetched_utc": "2026-12-29T12:02:20+00:00",
+ "generated_utc": "2026-12-29T13:13:45+00:00",
+ "fetched_utc": "2026-12-29T13:13:45+00:00",
  "point": {
   "lat": 39.515,
   "lon": 2.565,
@@ -41,12 +41,12 @@
     "arome_gust_factor": 1.24,
     "front_risk": false,
     "land_tmax_12_15": 16.8,
-    "sst": 15.9,
-    "dT_land_sea": 0.9,
+    "sst": 16.0,
+    "dT_land_sea": 0.8,
     "offshore_component_09_11_kt": 1.8,
-    "sb_index": 1.0,
+    "sb_index": 1.12,
     "sea_breeze_potential": "poor",
-    "air_minus_sea": -1.4,
+    "air_minus_sea": -1.5,
     "stability": "near-neutral",
     "cloud_mean_race": 0.0
    },
@@ -60,8 +60,8 @@
    ],
    "interpretation": [
     "Sea-breeze day per AROME: morning ENE land breeze, then S-SW filling. Climatology (buoy, winter): calm patch ~11 h, ~215° from 12 h, peak ~8.5 kt at 14 h.",
-    "Land-sea contrast: inland max 16.8 °C vs sea 15.9 °C (ΔT +0.9 °C); morning offshore component 1.8 kt → sea-breeze potential poor.",
-    "Over the water: air -1.4 °C vs sea → near-neutral.",
+    "Land-sea contrast: inland max 16.8 °C vs sea 16.0 °C (ΔT +0.8 °C); morning offshore component 1.8 kt → sea-breeze potential poor.",
+    "Over the water: air -1.5 °C vs sea → near-neutral.",
     "Cloud 0% during racing.",
     "History (Sea breeze (Embat, S-SW), AROME 0-6 kt, 77 days, Oct-Mar since 2022-11): buoy averaged 6.07 kt (q25-q75 5.67-6.95, n=18) when AROME said 5.12 kt (median of all 77 days). LEPA airport averaged 5.5 kt (n=77). Direction 11→15 h at the buoy: veer 100% / back 0% / steady 0% (n=2)."
    ],
@@ -816,5 +816,5 @@
    "url": "https://github.com/ccarbajal1984/capa-wind/blob/main/docs/KNOWLEDGE.md"
   }
  ],
- "arome_sig": "46|1798707600|1798707600|9.2|302"
+ "arome_sig": "45|1798707600|1798707600|9.2|302"
 }
