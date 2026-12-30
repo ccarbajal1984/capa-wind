@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-30T11:17:06+00:00",
- "fetched_utc": "2026-12-30T11:17:06+00:00",
+ "generated_utc": "2026-12-30T12:01:52+00:00",
+ "fetched_utc": "2026-12-30T12:01:52+00:00",
  "point": {
   "lat": 39.515,
   "lon": 2.565,
@@ -38,7 +38,7 @@
     "spd_trend": 6.2,
     "transition": true,
     "pmsl_change_8_18": -5.1,
-    "arome_gust_factor": 1.23,
+    "arome_gust_factor": 1.32,
     "front_risk": true,
     "land_tmax_12_15": 17.1,
     "sst": 16.0,
@@ -54,15 +54,15 @@
     "11:00 3 kt (g5) E 86°",
     "12:00 1 kt (g4) E 82°",
     "13:00 2 kt (g3) SE 142°",
-    "14:00 10 kt (g12) SW 217°",
-    "15:00 10 kt (g12) SW 216°",
-    "16:00 9 kt (g12) SSW 209°"
+    "14:00 10 kt (g13) SW 217°",
+    "15:00 10 kt (g13) SW 216°",
+    "16:00 9 kt (g13) SSW 209°"
    ],
    "interpretation": [
     "Sea-breeze day per AROME: morning ENE land breeze, then S-SW filling. Climatology (buoy, winter): calm patch ~11 h, ~215° from 12 h, peak ~8.5 kt at 14 h.",
     "Land-sea contrast: inland max 17.1 °C vs sea 16.0 °C (ΔT +1.1 °C); morning offshore component 1.7 kt → sea-breeze potential poor.",
     "Over the water: air -1.0 °C vs sea → near-neutral.",
-    "Front/instability warning: MSL pressure change 08→18 h -5.1 hPa, AROME gust factor 1.23.",
+    "Front/instability warning: MSL pressure change 08→18 h -5.1 hPa, AROME gust factor 1.32.",
     "Cloud 100% during racing — heavy cloud weakens or delays the thermal.",
     "History (Sea breeze (Embat, S-SW), AROME 6-10 kt, 81 days, Oct-Mar since 2022-11): buoy averaged 7.79 kt (q25-q75 6.43-10.49, n=19) when AROME said 7.38 kt (median of all 81 days). LEPA airport averaged 8.2 kt (n=81). Direction 11→15 h at the buoy: veer 50% / back 38% / steady 12% (n=8)."
    ],
@@ -251,7 +251,7 @@
     {
      "time": "08:00",
      "spd": 2.6,
-     "gst": 3.7,
+     "gst": 4.1,
      "dir": 73,
      "compass": "ENE",
      "temp": 12.9,
@@ -275,7 +275,7 @@
     {
      "time": "10:00",
      "spd": 4.0,
-     "gst": 5.1,
+     "gst": 5.2,
      "dir": 79,
      "compass": "E",
      "temp": 13.2,
@@ -287,7 +287,7 @@
     {
      "time": "11:00",
      "spd": 2.9,
-     "gst": 5.1,
+     "gst": 5.2,
      "dir": 86,
      "compass": "E",
      "temp": 13.5,
@@ -299,7 +299,7 @@
     {
      "time": "12:00",
      "spd": 1.4,
-     "gst": 4.5,
+     "gst": 4.3,
      "dir": 82,
      "compass": "E",
      "temp": 13.6,
@@ -311,7 +311,7 @@
     {
      "time": "13:00",
      "spd": 2.2,
-     "gst": 3.1,
+     "gst": 3.3,
      "dir": 142,
      "compass": "SE",
      "temp": 14.1,
@@ -323,7 +323,7 @@
     {
      "time": "14:00",
      "spd": 10.3,
-     "gst": 12.2,
+     "gst": 13.2,
      "dir": 217,
      "compass": "SW",
      "temp": 16.4,
@@ -335,7 +335,7 @@
     {
      "time": "15:00",
      "spd": 10.3,
-     "gst": 12.1,
+     "gst": 13.0,
      "dir": 216,
      "compass": "SW",
      "temp": 16.4,
@@ -347,7 +347,7 @@
     {
      "time": "16:00",
      "spd": 9.1,
-     "gst": 12.1,
+     "gst": 12.8,
      "dir": 209,
      "compass": "SSW",
      "temp": 16.2,
@@ -359,7 +359,7 @@
     {
      "time": "17:00",
      "spd": 8.0,
-     "gst": 11.5,
+     "gst": 11.1,
      "dir": 209,
      "compass": "SSW",
      "temp": 16.1,
@@ -371,7 +371,7 @@
     {
      "time": "18:00",
      "spd": 7.9,
-     "gst": 10.5,
+     "gst": 9.7,
      "dir": 213,
      "compass": "SSW",
      "temp": 16.1,
@@ -395,7 +395,7 @@
     {
      "time": "20:00",
      "spd": 8.8,
-     "gst": 10.9,
+     "gst": 11.3,
      "dir": 230,
      "compass": "SW",
      "temp": 15.8,
@@ -419,7 +419,7 @@
     "morning_dir": 303.0,
     "morning_spd": 8.2
    },
-   "headline": "Northerly (Tramuntana / Mestral): 12 kt avg from NW (308°) 11-16 h, persistent veer (right). Favoured: right. Confidence medium.",
+   "headline": "Northerly (Tramuntana / Mestral): 12 kt avg from NW (308°) 11-16 h, persistent veer (right). Favoured: right. Confidence high.",
    "flags": {
     "dir_11": 301,
     "dir_16": 316,
@@ -430,8 +430,8 @@
     "spd_trend": 5.5,
     "transition": false,
     "pmsl_change_8_18": 1.8,
-    "arome_gust_factor": 1.7,
-    "front_risk": true,
+    "arome_gust_factor": 1.47,
+    "front_risk": false,
     "land_tmax_12_15": 16.6,
     "sst": 16.0,
     "dT_land_sea": 0.6,
@@ -443,18 +443,17 @@
     "cloud_mean_race": 8.0
    },
    "evolution": [
-    "11:00 9 kt (g19) WNW 301°",
-    "12:00 10 kt (g20) NW 306°",
-    "13:00 12 kt (g20) NW 304°",
-    "14:00 13 kt (g20) NW 313°",
+    "11:00 9 kt (g13) WNW 301°",
+    "12:00 10 kt (g15) NW 306°",
+    "13:00 12 kt (g18) NW 304°",
+    "14:00 13 kt (g19) NW 313°",
     "15:00 15 kt (g21) NW 311°",
-    "16:00 15 kt (g21) NW 316°"
+    "16:00 15 kt (g22) NW 316°"
    ],
    "interpretation": [
     "Offshore northerly: gusty and shifty near shore, flatter water close in; expect the wind to ease or back late if the gradient weakens (watch AROME trend).",
     "Land-sea contrast: inland max 16.6 °C vs sea 16.0 °C (ΔT +0.6 °C); morning offshore component 2.7 kt → sea-breeze potential poor.",
     "Over the water: air -0.3 °C vs sea → near-neutral.",
-    "Front/instability warning: MSL pressure change 08→18 h 1.8 hPa, AROME gust factor 1.7.",
     "History (Northerly (Tramuntana / Mestral) (all speeds; fewer than 8 buoy days in the 10-15 kt band), 104 days, Oct-Mar since 2022-11): buoy averaged 11.86 kt (q25-q75 9.58-13.36, n=20) when AROME said 8.05 kt (median of all 104 days). LEPA airport averaged 11.05 kt (n=104). Direction 11→15 h at the buoy: veer 50% / back 33% / steady 17% (n=6)."
    ],
    "strategy": {
@@ -467,11 +466,10 @@
     "windward_mark": "Expected drift to the right (persistent): approach on the tack that keeps you inside the shift, and tack short of the layline (it moves)."
    },
    "confidence": {
-    "level": "medium",
-    "score": 2,
+    "level": "high",
+    "score": 3,
     "why": [
      "AROME HD vs AROME France 11-16 h: mean |Δspeed| 1.9 kt, |Δdir| 6°",
-     "front/instability flags (pressure change ≥3 hPa or AROME gust factor ≥1.6)",
      "AROME HD historical error in this regime at the buoy (Oct-Mar 11-16 h): MAE 2.7 kt, bias -0.1 kt, dir MAE 20.0° (n=107)"
     ]
    },
@@ -642,7 +640,7 @@
     {
      "time": "08:00",
      "spd": 9.4,
-     "gst": 14.0,
+     "gst": 13.4,
      "dir": 304,
      "compass": "NW",
      "temp": 15.3,
@@ -654,7 +652,7 @@
     {
      "time": "09:00",
      "spd": 8.9,
-     "gst": 13.8,
+     "gst": 13.4,
      "dir": 312,
      "compass": "NW",
      "temp": 15.1,
@@ -666,7 +664,7 @@
     {
      "time": "10:00",
      "spd": 8.4,
-     "gst": 16.7,
+     "gst": 13.8,
      "dir": 310,
      "compass": "NW",
      "temp": 15.6,
@@ -678,7 +676,7 @@
     {
      "time": "11:00",
      "spd": 9.3,
-     "gst": 19.0,
+     "gst": 13.4,
      "dir": 301,
      "compass": "WNW",
      "temp": 15.9,
@@ -690,7 +688,7 @@
     {
      "time": "12:00",
      "spd": 10.1,
-     "gst": 20.4,
+     "gst": 15.0,
      "dir": 306,
      "compass": "NW",
      "temp": 16.1,
@@ -702,7 +700,7 @@
     {
      "time": "13:00",
      "spd": 12.0,
-     "gst": 20.4,
+     "gst": 18.3,
      "dir": 304,
      "compass": "NW",
      "temp": 16.1,
@@ -714,7 +712,7 @@
     {
      "time": "14:00",
      "spd": 12.9,
-     "gst": 20.2,
+     "gst": 18.7,
      "dir": 313,
      "compass": "NW",
      "temp": 15.7,
@@ -726,7 +724,7 @@
     {
      "time": "15:00",
      "spd": 14.9,
-     "gst": 21.2,
+     "gst": 21.4,
      "dir": 311,
      "compass": "NW",
      "temp": 15.3,
@@ -738,7 +736,7 @@
     {
      "time": "16:00",
      "spd": 14.8,
-     "gst": 21.4,
+     "gst": 22.0,
      "dir": 316,
      "compass": "NW",
      "temp": 15.2,
@@ -750,7 +748,7 @@
     {
      "time": "17:00",
      "spd": 14.3,
-     "gst": 21.6,
+     "gst": 23.3,
      "dir": 317,
      "compass": "NW",
      "temp": 15.1,
@@ -762,7 +760,7 @@
     {
      "time": "18:00",
      "spd": 14.7,
-     "gst": 21.4,
+     "gst": 21.6,
      "dir": 316,
      "compass": "NW",
      "temp": 15.1,
@@ -774,7 +772,7 @@
     {
      "time": "19:00",
      "spd": 16.4,
-     "gst": 25.9,
+     "gst": 23.9,
      "dir": 317,
      "compass": "NW",
      "temp": 15.0,
@@ -786,7 +784,7 @@
     {
      "time": "20:00",
      "spd": 14.4,
-     "gst": 25.9,
+     "gst": 23.5,
      "dir": 314,
      "compass": "NW",
      "temp": 15.2,
@@ -824,5 +822,5 @@
    "url": "https://github.com/ccarbajal1984/capa-wind/blob/main/docs/KNOWLEDGE.md"
   }
  ],
- "arome_sig": "47|1798794000|1798794000|6.6|284"
+ "arome_sig": "46|1798794000|1798794000|6.6|284"
 }
