@@ -1,6 +1,6 @@
 {
- "generated_utc": "2027-01-01T18:57:39+00:00",
- "fetched_utc": "2027-01-01T18:57:39+00:00",
+ "generated_utc": "2027-01-01T19:02:19+00:00",
+ "fetched_utc": "2027-01-01T19:02:19+00:00",
  "point": {
   "lat": 39.515,
   "lon": 2.565,
@@ -357,7 +357,7 @@
     {
      "time": "17:00",
      "spd": 19.9,
-     "gst": 28.0,
+     "gst": 27.6,
      "dir": 257,
      "compass": "WSW",
      "temp": 14.8,
@@ -369,7 +369,7 @@
     {
      "time": "18:00",
      "spd": 19.4,
-     "gst": 29.4,
+     "gst": 28.8,
      "dir": 252,
      "compass": "WSW",
      "temp": 15.5,
@@ -381,7 +381,7 @@
     {
      "time": "19:00",
      "spd": 16.6,
-     "gst": 27.8,
+     "gst": 26.6,
      "dir": 249,
      "compass": "WSW",
      "temp": 15.6,
@@ -393,7 +393,7 @@
     {
      "time": "20:00",
      "spd": 19.2,
-     "gst": 25.9,
+     "gst": 26.4,
      "dir": 252,
      "compass": "WSW",
      "temp": 16.2,
@@ -428,7 +428,7 @@
     "spd_trend": -7.4,
     "transition": false,
     "pmsl_change_8_18": -1.9,
-    "arome_gust_factor": 1.5,
+    "arome_gust_factor": 1.52,
     "front_risk": false,
     "land_tmax_12_15": 17.7,
     "sst": 15.7,
@@ -442,11 +442,11 @@
    },
    "evolution": [
     "11:00 27 kt (g39) W 269°",
-    "12:00 25 kt (g38) W 272°",
+    "12:00 25 kt (g39) W 272°",
     "13:00 26 kt (g36) W 274°",
-    "14:00 24 kt (g36) W 279°",
+    "14:00 24 kt (g37) W 279°",
     "15:00 22 kt (g34) W 281°",
-    "16:00 20 kt (g30) W 281°"
+    "16:00 20 kt (g31) W 281°"
    ],
    "interpretation": [
     "Ponent over the land: watch the Calvià headland shadows; AROME historically biased +0.9 kt here (HD, buoy point).",
@@ -630,7 +630,7 @@
     {
      "time": "08:00",
      "spd": 25.7,
-     "gst": 37.1,
+     "gst": 36.2,
      "dir": 265,
      "compass": "W",
      "temp": 15.1,
@@ -642,7 +642,7 @@
     {
      "time": "09:00",
      "spd": 24.7,
-     "gst": 37.5,
+     "gst": 36.5,
      "dir": 269,
      "compass": "W",
      "temp": 15.3,
@@ -654,7 +654,7 @@
     {
      "time": "10:00",
      "spd": 22.2,
-     "gst": 35.8,
+     "gst": 34.6,
      "dir": 266,
      "compass": "W",
      "temp": 15.7,
@@ -666,7 +666,7 @@
     {
      "time": "11:00",
      "spd": 27.0,
-     "gst": 38.9,
+     "gst": 39.3,
      "dir": 269,
      "compass": "W",
      "temp": 15.7,
@@ -678,7 +678,7 @@
     {
      "time": "12:00",
      "spd": 24.9,
-     "gst": 38.5,
+     "gst": 39.3,
      "dir": 272,
      "compass": "W",
      "temp": 15.9,
@@ -690,7 +690,7 @@
     {
      "time": "13:00",
      "spd": 25.5,
-     "gst": 36.2,
+     "gst": 36.3,
      "dir": 274,
      "compass": "W",
      "temp": 16.1,
@@ -702,7 +702,7 @@
     {
      "time": "14:00",
      "spd": 24.4,
-     "gst": 36.5,
+     "gst": 36.7,
      "dir": 279,
      "compass": "W",
      "temp": 16.3,
@@ -714,7 +714,7 @@
     {
      "time": "15:00",
      "spd": 21.6,
-     "gst": 34.0,
+     "gst": 34.4,
      "dir": 281,
      "compass": "W",
      "temp": 16.8,
@@ -726,7 +726,7 @@
     {
      "time": "16:00",
      "spd": 19.6,
-     "gst": 29.9,
+     "gst": 30.7,
      "dir": 281,
      "compass": "W",
      "temp": 17.2,
@@ -738,7 +738,7 @@
     {
      "time": "17:00",
      "spd": 18.8,
-     "gst": 28.0,
+     "gst": 27.6,
      "dir": 283,
      "compass": "WNW",
      "temp": 17.1,
@@ -750,7 +750,7 @@
     {
      "time": "18:00",
      "spd": 18.8,
-     "gst": 27.0,
+     "gst": 27.2,
      "dir": 291,
      "compass": "WNW",
      "temp": 17.1,
@@ -762,7 +762,7 @@
     {
      "time": "19:00",
      "spd": 18.7,
-     "gst": 29.5,
+     "gst": 29.4,
      "dir": 311,
      "compass": "NW",
      "temp": 17.3,
@@ -774,7 +774,7 @@
     {
      "time": "20:00",
      "spd": 18.2,
-     "gst": 29.0,
+     "gst": 32.3,
      "dir": 312,
      "compass": "NW",
      "temp": 17.0,
@@ -812,5 +812,5 @@
    "url": "https://github.com/ccarbajal1984/capa-wind/blob/main/docs/KNOWLEDGE.md"
   }
  ],
- "arome_sig": "48|1798995600|1798995600|10.0|287"
+ "arome_sig": "48|1798999200|1798999200|7.9|290"
 }
